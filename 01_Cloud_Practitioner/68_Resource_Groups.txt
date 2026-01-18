@@ -1,0 +1,22 @@
+### RESOURCE GROUPS ###
+
+Resource Groups are a collection of resource that share on or more tags.
+Tag is a key-value pair that you can assign to AWS resources.
+Tag help you organize and consolidate information based on your project and resources that you use.
+
+Resource Froups can display details about a group of resource based on:
+- Metrics 
+- Alarm 
+- Configuration setting 
+
+##Create Resource Groups 
+1. Create Resource Groups 
+   Resource Groups & Tags Editor > Resources > Create Resource Group > Create resource group >
+
+   Group type     : Tag based 
+   Resource types : All 
+   Tags           : Project = Production 
+   Group name     : MyGroupProduction 
+
+2. View Resource Groups
+   Resource Groups & Tags Editor > Resources > Saved Resource Groups > Choose your resource group 

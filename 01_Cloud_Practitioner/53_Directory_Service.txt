@@ -1,0 +1,22 @@
+### DIRECTORY SERVICE ###
+
+Directory service is maps the names of network resources to their network addresses.
+A directory service is shared information infrastructure for locating, managing, administrating resource like:
+- Volumes 
+- Folders 
+- Files 
+- Printers 
+- User 
+- Group 
+- Device 
+- Telephone numbers, etc 
+
+Well known directory services:
+- Domain Name Service (DNS)
+  Directory service for internet.
+- Microsoft Azure Active Directory 
+- Apache Directory Server 
+- Oracle Internet Directory 
+- OpenLDAP 
+- Cloud Identity 
+- JumpCloud 

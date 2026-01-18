@@ -1,0 +1,35 @@
+### BUSINESS CENTRIC SERVICES ###
+
+• Amazon Connect 
+  Virtual services.
+  You can create workflow to route callers.
+  You can record phone call and manage a queue of callers based on the same proven system by Amazon customer service teams.
+
+• Workspace 
+  Virtual remote dekstop service.
+  Secured managed service for provisioning either Windows or Linux dekstop in just few minutes which quickly scale up to thousand of dekstop.
+
+• WorkDocs 
+  Shared collaboration service.
+  A centralized storage to share content and files (similiar to Microsoft SharePoint).
+
+• Chime 
+  Video-conference service (similiar to Zoom or Skype).
+  You can screenshare and have multiple people on call.
+  It is secure by default and it can show you a calendar of your upcoming calls.
+
+• WorkMail 
+  Managed business email, contacts and calendar service (similiar to Gmail or Exchange).
+
+• Pinpoint 
+  Marketing campaign management service.
+  Pinpoint is for sending targeted email via SMS, push notifications and voice messages.
+  You can perform A/B testing or create Journeys (complex email response workflows).
+
+• Simple Email Service (SES)
+  Transactional email service.
+  You can integrate SES into your application to send email.
+
+• QuickSight 
+  Business Intelegence (BI) service.
+  Connect multiple datasources and quickly visualize data in form of graph with little to no progamming knowledge.

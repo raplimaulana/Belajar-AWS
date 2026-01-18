@@ -1,0 +1,11 @@
+### AWS CLOUDHSM ###
+
+AWS CloudHSM is a single-tenant HSM as a service that automates hardware provisioning, software patching, high availability and backup.
+AWS CloudHSM enable you to generate and use your encryption keys on a FIPS 140-42 level 3 validated hardware.
+You can also transfer your keys to other commercial HSM solutions to make it easy for you to migrate keys on or off of AWS.
+You can configure AWS KMS to use AWS CloudHSM cluster as a custom key store rather than default KMS key store.
+
+Build on open HSM industry standards to integrate with:
+- PKC#11
+- Java Cryptography Extensions (JCE)
+- Microsoft CryptoNG (CNG) libraries

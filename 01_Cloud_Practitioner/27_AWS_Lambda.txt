@@ -1,0 +1,18 @@
+### AWS LAMBDA ###
+
+AWS Lambda is serverless function services.
+Run code without provisioning or managing server.
+Upload small piece of code, choose much memory and how long function is allowed to run before timing out.
+You charged based on runtime of serverless function rounded.
+
+##Create AWS Lambda 
+Lambda > Create function >
+
+Create function : Use a blueprint 
+Blueprint       : hello-world 
+Function name   : myHelloWorld 
+Execution       : Create a new role with basic lambda permissions 
+Lambda function code 
+Runtime         : Node.js 12.x 
+Architecture    : x86_64 
+code            : *copy your code

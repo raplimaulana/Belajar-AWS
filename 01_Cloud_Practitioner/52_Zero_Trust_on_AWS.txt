@@ -1,0 +1,31 @@
+### ZERO TRUST ON AWS ###
+
+Zero trust model operates on the principle of "trust no one, verify everything".
+
+• AWS Identify and Access Management (IAM)
+  - IAM policies
+    - aws:SourceIp               = restrict an IP address 
+    - aws:RequestedRegion        = restric an region 
+    - aws:MultiFactorAuthPresent = resstrict if MFA is turned off
+    - aws:CurrentTime            = restrict access based on time of day 
+  - Permission boundaries 
+  - Service control policies (Organization-wide Policies)
+
+• AWS CloudTrail 
+  Track all API calls.
+
+• Amazon GuardDuty 
+  Detect suspicious or malicious activitry based on CloudTrain and other logs.
+
+• Amazon Detective 
+  Used to analyze, insvestigate and quickly identify security issues.
+  Can ingest findings from GuardDuty.
+
+##Zero Trust on AWS with Third Parties 
+AWS does techically implement a Zero trust model, but doesn't allow for intelligent identity security controls.
+For example Azure Active Directory has real time and calculated risk detection based more data point than AWS.
+
+Third party solutions:
+- Azure Active directory (Azure AD)
+- Google BeyondCorp 
+- JumpCloud

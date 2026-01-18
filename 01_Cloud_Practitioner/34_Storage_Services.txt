@@ -1,0 +1,91 @@
+### STORAGE SERVICES ###
+
+• Elastic Block Storage (EBS) - Block Storage
+  When you need a virtual hard drive attached to a VM.
+  Add block storage to VM instances.
+  Data is split into evently split blocks.
+  Directly accessed by OS.
+  Support only a single write volume.
+
+  Storage (FC, iSCSI) > Server (OS) > App
+
+• AWS Elastic File Storage (EFS) - File System Storage
+  When you need a file-share where multiple users or VM need to access the same drive.
+  Create fully managed, high-performance NFS file server on Google Cloud.
+  File is stored with data and metadata.
+  Multiple connections via a network share.
+  Support multiple reads, writing lock the file.
+
+  Storage (NFS, SMB) > NAS Exports > App
+
+• Amazon Simple Storage Service (S3) - Object Storage
+  When you just want to upload files and not have to worry about underlying infrastucture (not intended for gigh IOPs).
+  Store objects with global edge cahing.
+  Object is stored with data, metadata and unique ID.
+  Scales with limited no file limit or storage limit.
+  Supports multiple reads and writes (no locks).
+
+  Storage (HTTP/HTTPS, API) > Internet > App
+
+##AWS Storage Services 
+• Simple Storage Service (S3)
+  Serverless object storage service.
+  You can upload very large file and an unlimitied amount of file.
+  Pay for what you store and not worry about the underlying file system or upgrading disk size.
+
+• S3 Glacier 
+  Cold storage service.
+  It design as a low cost storage solution for archiving and long-term backup.
+  It use previous generation HDD drives to get that low cost.
+  It's highly secure and durable.
+
+• Elastic Block Storage (EBS) 
+  Persistent block service.
+  It is virtual hard drive in the cloud you attach to EC2 instances.
+  You can choose different kind of hard drive like SSD, IOPS, Throughput HDD and Cold HDD.
+
+• Elastic File Storage (EFS)
+  Cloud native NFS file system service.
+  File storage you can mount to multiple EC2 instances at the same time.
+  When you need to share file between multiple servers.
+
+• Storage Gateway 
+  Hybrid cloud storage service that extends your om-premise storage to cloud.
+
+• File Gateway 
+  Extends your local storage to AWS S3.
+
+• Volume Gateway 
+  Caches your local drives to S3, so you have a continous backup of local files in cloud.
+
+• Tape Gateway 
+  Store files onto virtual tapes for backing up your file on very cost effective long term storage.
+
+• AWS Snow Family 
+  Storage device used to physically migrate large amounts data to cloud.
+  - Snowball Edge (Snowball)
+    Briefcase size data storage device (50-80 TB).
+  
+  - Snow Mobile
+    Cargo container filled with racks of storage and compute that is transported via semi-trailer tractor truck to transfer up to 100PB of data per trailer.
+
+  - Snowcone 
+    Very small version of Snowball Edge that can transfer 8TB of data.
+
+• AWS Backup 
+  Fully managed backup service that makes it easy to centralize and automate backup of data across multipe AWS service like EC2, EBS, DynamoDB, etc.
+  You create backup plans.
+
+• CloudEndure Disaster Recovery 
+  Continuously replicate you machine into low-cost staging area in your target AWS account and preferred region enabling fast and and reliable recovery in case of IT datacenter failure.
+
+• Amazon FSx 
+  Feature rich and highly-performant file system.
+  That can be used for Windows (SMB) or Linux (Lustre).
+
+ - Amazon FSx for Windows File Server 
+   Use SMB protocol and allows you to mount FSx to Windows.
+
+ - Amazon FSx for Lustre 
+   Use Linux Lustre file system and allow you to mount FSx to Linux server. 
+

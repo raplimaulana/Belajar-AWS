@@ -1,0 +1,24 @@
+### APEX VS OPEX ###
+
+• Capital Expenditure (CAPEX)
+  Spending money upfront on physical infrastructure.
+  Deducing that expense from you tax bill over time.
+  With CAPEX, you have to guess upfront what you plan to spend.
+  
+  - Server costs (computer)
+  - Storage costs (hard drive)
+  - Network costs (router, cable, switch)
+  - Backup and archive costs
+  - Disaster Recovery costs 
+  - Datacenter costs (rent, cooling, physical security)
+  - Technical personal 
+
+• Operation Expenditure (OPEX)
+  Cost associated with an on on-premises datacenter that has shifted the cost of service provider.
+  Customer only has to be concerned with non-physical costs.
+  With OPEX, you can try a product or service without investing in equipment.
+
+  - Leasing software and customizing features 
+  - Training employees in cloud services 
+  - Paying for cloud support 
+  - Billing based on cloud metrics like computr usage, storage usage, etc. 

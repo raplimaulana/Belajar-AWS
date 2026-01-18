@@ -1,0 +1,7 @@
+### EBS ###
+
+##Create EBS 
+EC2 > Elastic Block Store > Volumes > Create Volume 
+
+##Create EBS Via Creating EC2 
+EC2 > Instances > Launch instance > Choose AMI > Add Storage > 

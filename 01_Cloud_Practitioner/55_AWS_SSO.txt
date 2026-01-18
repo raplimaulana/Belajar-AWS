@@ -1,0 +1,3 @@
+### AWS SSO ###
+
+AWS Single Sign-On (AWS SSO) is where you can create or connect your workforce identities in AWS once and manage access centrally accross your AWS organization.

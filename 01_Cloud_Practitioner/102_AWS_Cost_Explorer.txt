@@ -1,0 +1,10 @@
+### AWS COST EXPLORER ###
+
+AWS Cost Explorer let you visualize, understand and manage your AWS cost and usage over time.
+AWS Cost Explorer shows up in US-East-1.
+
+##Launch AWS Cost Explorer 1
+AWS Cost Explorer > Launch Cost Explorer 
+
+##Launch AWS Cost Explorer 2
+Your Profile Account > My Billing Dashboard > Cost Explorer > Launch Cost Explorer 

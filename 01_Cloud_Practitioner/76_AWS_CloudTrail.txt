@@ -1,0 +1,30 @@
+### AWS CLOUDTRAIL ###
+
+AWS CloudTrail is a service that enable governance, compliance, operational auditing and risk auditing of your AWS account.
+AWS CloudTrail is used to monitor API calls and action made on an AWS account.
+
+AWS CloudTrail is already logging by default and will logs for last 90 days via Event History.
+If you need more than 90 days, you need to create a Trails.
+Trails are output to S3 and do not have GUI like Event History, so to analyze Trails you have to use Amazon Athena.
+
+
+##Create Trails on CloudTrail 
+CloudTrail > Trails > Create trail >
+
+Trail name                         : MyNewTrail 
+Storage location                   : Create new S3 bucket 
+Trail log bucket and folder        : aws-cloudtrail-logs-97q7147-24t35i
+Log fileSSE-KMS encryption         : True 
+Customer managed AWS KMS key       : Existing 
+AWS KMS alias                      : ui589q-9wbjofs-hjoq80q-jnq3u9
+Log file validation                : Enabled 
+SNS notification deliver           : False 
+CloudWatch Logs                    : False 
+Events 
+Event type                         : Management events 
+Management events 
+API activity                 
+Read                               : True 
+Write                              : True 
+Exclude AWS KMS events             : False 
+Exclude Amazon RDS Data API events : False

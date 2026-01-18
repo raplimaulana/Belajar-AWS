@@ -1,0 +1,9 @@
+### AWS INSPECTOR ###
+
+What is Hardening?
+Hardening is act of eliminating as many security risks as possible.
+Hardening is common for VM where you can run a collection of security checks known as a security branchmark.
+
+AWS Inspector run a security benchmark against spesific EC2 instances.
+You can run a variety of security benchmarks.
+One very popular benchmark you can run is by CIS which has 699 checks.

@@ -1,0 +1,17 @@
+### REGION ###
+
+Region are geographically distinct locations consisting of one or more Availability Zones.
+Every region is physically isolated from and independent of every other region in terms of location, power and water supply.
+Each region generally has three Availability Zones.
+
+##Regional vs Global Services 
+• Regional Services 
+  AWS scope their AWS Management Console on a selected region.
+  This will determine where an AWS service will be launched and what will be seen within an AWS Service's console.
+  You generally don't explicitly set region for a service at the time of creation.
+
+• Global Services 
+  Some AWS services operate across multiple regions and the region will be fixed to "Global".
+  e.g: IAM, Amazon S3, CloudFront, Route53
+  
+  For those global services 

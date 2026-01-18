@@ -1,0 +1,13 @@
+### AWS LOCAL ZONES ###
+
+##Create AWS Local Zones 
+1. Create AWS Local Zones 
+   EC2 > EC2 Dashboard > Account attributes > Zones > Switch region to Oregon > 
+
+   Local Zones 
+   US West (Los Angeles) - us-west-2-lax-1 : Enabled
+
+2. Check Created AWS Local Zones on VPC 
+   VPC > Carrier gateways > 
+
+   Wavelength Zone opt-in required : Manage Zone settings 

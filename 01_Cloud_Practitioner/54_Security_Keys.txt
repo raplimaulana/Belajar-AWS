@@ -1,0 +1,4 @@
+### SECURITY KEYS ###
+
+Security key is a secondary device used as second step in authentication process to gain access to a device, workstation or application.
+A security key can resemble a memory stick.

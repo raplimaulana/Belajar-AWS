@@ -1,0 +1,7 @@
+### AWS WAVELENGTH ZONES ###
+
+AWS Wavelength Zones allow for edge computing on 5G Networks.
+Application will have ultra-low latency being as close as possible to user.
+AWS has partnered with various Telecom companies to utilize their 5G networks.
+
+You create a subnet tied to a Wavelength Zones and then you can launch VM to the edge of targeted 5G networks.

@@ -1,0 +1,23 @@
+### EDGE AND HYBRID COMPUTING SERVICES ###
+
+What is edge computing?
+When you push your computing workloads outside of your network to run close to the destination location.
+
+What is hybrid computing?
+When you're able to run workloads on both your on-premise datacenter and AWS VPC.
+
+• AWS Outpost 
+  Physical rack of servers that you put in your datacenter.
+  AWS Outpost allow you to use AWS API and services such as EC2 right in your datacenter.
+
+• AWS Wavelength 
+  Allow you to build and launch your applications in a telecom datacenter.
+  By doing this your applications with have ultra-low latency since they will be pushed over a 5G network and be closest as possible to end user.
+
+• VMWare Cloud on AWS 
+  Allow you to manage on-premise VM using VMWare as EC2 instances.
+  Datacenter must being using VMWare for virtualization.
+
+• AWS Local Zones 
+  Edge datacenter located outside of an AWS region so you can use AWS closer to end destination.
+  When you need faster computing, storage and database in populated area that are outside of an AWS region.

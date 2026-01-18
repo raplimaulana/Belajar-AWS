@@ -1,0 +1,41 @@
+### CONTAINER SERVICES ###
+
+• Primary Services 
+ • Elastic Container Service (ECS)
+   - No cold start 
+   - Self manage EC2 
+
+ • AWS Fargate 
+   - More robust than AWS Lambda 
+   - Scale to zero cost 
+   - AWS managed EC2 
+
+ • Elastic Kubernetes Service (EKS)
+   - Oper source 
+   - Avoid vendor lock in 
+
+ • AWS Lambda 
+   - Only think about code 
+   - Short running task 
+   - Can deploy custom container 
+
+• Provisioning and Deployment
+  • Elastic Beanstalk (EB)
+    - ECS on training wheels
+    - Platform as a Services 
+
+  • App Runner 
+    - Platform as a services specifically for container 
+
+  • AWS Copilot CLI 
+    - Build, release and operate production ready containerized application on AWS App Runner, Amazon ECS and AWS Fargate.    
+
+• Supporting Services 
+  • Elastic Container Registry (ECR)
+    - Repository for your docker image.
+
+  • X-Ray 
+    - Analyze and debug between microservices 
+
+  • Step Functions 
+    - Stich together Lambda and ECS task.

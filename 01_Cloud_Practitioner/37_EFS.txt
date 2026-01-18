@@ -1,0 +1,45 @@
+### EFS ###
+
+##Create EFS 
+1. Create EFS
+   EFS > File systems > Create file system > 
+
+   Name                        : MyEFS 
+   Availability and Duraiblity : Regional 
+   Automatic backups           : Enable automatic backups 
+   Lifecycle management 
+   Transition into IA          : 30 days since last access 
+   Transition out of IA        : On first access 
+   Performance mode            : General Purpose 
+   Throughput mode             : Bursting 
+   Encryption                  : Enable encryption of data at rest 
+   Virtual Private Cloud (VPC) : default (vpc-bd9bdcc7)
+   Mount targets               : - Availability zone = us-east-1a, Subnet ID = subnet-b055649e, IP address = Automatic, Security groups = default sg-2198be7f
+                                 - Availability zone = us-east-1b, Subnet ID = subnet-30aa507d, IP address = Automatic, Security groups = default sg-2198be7f
+                                 - Availability zone = us-east-1c, Subnet ID = subnet-985760c4, IP address = Automatic, Security groups = default sg-2198be7f
+                                 - Availability zone = us-east-1d, Subnet ID = subnet-10c8e377, IP address = Automatic, Security groups = default sg-2198be7f
+                                 - Availability zone = us-east-1e, Subnet ID = subnet-7f027c41, IP address = Automatic, Security groups = default sg-2198be7f
+
+2. Create Access Point
+   EFS > File systems > My EFS > Create Access point > 
+
+   Name                : MyAccessPoint 
+   Root directory path : /
+
+3. Mount EFS to EC2
+   EFS > File systems > My EFS > Attach > 
+
+   - Mount via DNS 
+     Using the EFS mount helper : sudo mount -t efs -o tls fs-0f0df31072293ed087:/ efs 
+     Using the NFS client       : sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport fs-0f0df31072293ed087.efs.us-east-1.amazonaws.com:/ efs 
+
+   - Mount via IP 
+     Availability zone          : us-east-1a
+     Using the NFS client       : sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport 172.31.81.138:/ efs 
+
+4. Launch EC2 
+   EC2 > Instances > Launch instance > Choose AMI > Configure Instance > 
+
+   ...
+   File systems                 : fs-0f0df31072293ed087 /mnt/efs/fs1
+   ...

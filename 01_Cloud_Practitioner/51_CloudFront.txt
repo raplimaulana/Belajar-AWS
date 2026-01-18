@@ -1,0 +1,38 @@
+### CLOUDFRONT ###
+
+CloudFront is Amazon’s Content Delivery Network (CDN) that speeds up the delivery of websites, APIs, videos, images, and other static or dynamic content to users around the world.
+CloudFront stores (caches) your content in global edge locations so users get data from a nearby server, not from your origin (S3, EC2, Load Balancer, etc).
+
+What CloudFront does?
+- Faster load time
+- Reduced load on your origin server
+- Global distribution
+- Built-in security (DDoS, WAF, HTTPS)
+
+How CloudFront Works
+1. User requests https://xxx.cloudfront.net/image.png
+2. CloudFront checks nearest edge location:
+   If cached     → returns instantly
+   If not cached → fetches from origin (e.g., S3), caches it, then returns to user
+
+##Create CloudFront 1
+CloudFront > Distribution > Create distribution > 
+
+Origin domain        : my-bucket-157802551079389.us-east-1.amazonaws.com
+Origin path          : 
+Name                 : my-bucket-157802551079389.us-east-1.amazonaws.com
+S3 bucket access     : Don't use OAI (bucket must allow public access)
+Enable Origin Shield : No
+
+##Create CloudFront 2
+CloudFront > Function > Create function > 
+
+Name          : MyCloudFrontFunction 
+Build 
+Function code : *copy your code
+Test          
+Event Type    : Viewer Request 
+Stage         : Development 
+HTTP Method   : GET 
+URL Path      : /index.html 
+IP Address    : 1.2.3.4

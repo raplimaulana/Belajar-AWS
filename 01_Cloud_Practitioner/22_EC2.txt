@@ -1,0 +1,301 @@
+### EC2 ###
+
+Elastic Compute Cloud (EC2) allows you to launch VM.
+
+##Instance Families 
+Instance families are different combinations of CPU, memory, storage and netwoking capacity.
+Instance families allow you to choose appropriate combination of capacity to meet your application's unique requirements.
+
+Kind of EC2 instance families:
+- General Purpose
+  Balance of compute, memory and networking resources.
+  Use case : web server, repositories, etc.
+  e.g : A1. T2, T3, T3a, T4g, M4, M5a, M5n, M6zn, M6g, M6i, Mac.
+
+- Compute Optimized 
+  Ideal for compute bound application that benefit from high performance processor.
+  Use case : scientific modelling, dedicated gaming server, etc.
+  e.g : C4, C5, Cba, C6g, C6gn.
+
+- Memory Optimmized 
+  Fast performance for workloads that process large dataset in memory.
+  Use case : in-memory caches, in-memory databases, real time big data analytics, etc.
+  e.g : R4, R5, R5a, R5b, R5n, X1, X1e, Z1d
+
+- Accelerated Optimized 
+  Hardware accelerators or co-processor.
+  Use case : machine learning, computational finance, seismic analysis, speech recognition, etc.
+  e.g : P2, P3, P4, G3, G4dn, F1, Inf1, VT1.
+
+- Storage Optimized 
+  High, sequential read and write access to very large dataset on local storage.
+  Use case : NoSQL, in-memory or transactional databases, data warehousing.
+  e.g : I3, I3en, D2, D3, D3en, H1.
+
+##Instance Type
+Instance type is a particular instance size and instance family.
+e.g: nano, micro, small, medium, large, xlarge, 2xlarge, 4xlarge, 8xlarge, etc.
+
+##EC2 Tenancy 
+EC2 has three level of tenacy:
+• Dedicated Instance 
+  You server always live in spesific slot server.
+
+• Dedicated Host 
+  Your have control on 1 rack server and choose slot server on that rack.
+  Dedicated Host are single-tenant EC2 instances design to let you Bring-Your-Own-License (BYOL) based on machine characteristics.
+
+• Default 
+  Your server live randomly on any rack server until reboot an run again on another rack server.
+
+##Dedicated Host vs Dedicated Instance 
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+|                                          |             Dedicated Instance             |                        Dedicated Hosts                       |
+|------------------------------------------|--------------------------------------------|--------------------------------------------------------------|
+| Isolation                                | Instance isolation                         | Physical server isolation                                    |
+|------------------------------------------|--------------------------------------------|--------------------------------------------------------------|
+| Billing                                  | Per instance billing (+$2 per region free) | Per host billing                                             |
+|------------------------------------------|--------------------------------------------|--------------------------------------------------------------|
+| Visibility of physical characteristics   | No visibilities                            | Socket, core, host ID                                        |
+|------------------------------------------|--------------------------------------------|--------------------------------------------------------------|
+| Arffinity between host and instance      | No affinity                                | Consistency deploy to same instance and same physical server |
+|------------------------------------------|--------------------------------------------|--------------------------------------------------------------|
+| Targeted instance placement              | No control                                 | Additional control over instance pacement on physical server |
+|------------------------------------------|--------------------------------------------|--------------------------------------------------------------|
+| Automatic instance placement             | Yes                                        | Yes                                                          |
+|------------------------------------------|--------------------------------------------|--------------------------------------------------------------|
+| Add capacity using an allocation request | No                                         | Yes                                                          |
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+##EC2 Pricing Models 
+• On-Demand (Least Commitment)
+  - Pay as you go model
+  - Low cost and flexible 
+  - Only pay per hour or per second
+  - Short-term, spiky and unpredictable workloads 
+  - For first time apps 
+
+  *default pricing EC2
+
+• Reserved / Reserved Instance (Best Long-Term)                  #up to 75% off
+  - Steady state or predictable usage 
+  - Commit to EC2 over a 1 or 3 year term 
+  - Can resell unused reserved instances using sharing multiple account within an AWS Organization
+  - Reserved instance do not renew automatically, it will use On-Demand with no interuptions to service
+  - Class options:
+    - Standard 
+      - Up to 75% reduce pricing compared to on-demand
+      - You can modify reserved attributes
+        - Change AZ within same region 
+        - Change scope of Zonal RI to Regional RI or visa versa 
+        - Change instance size (Linux/Unix only, default tenancy)
+        - Change network from EC2 classic to VPC and visa versa
+      - Can't be exchanged 
+      - Can be bought or sold in RI marketplace
+    
+    - Convertible 
+      - Up to 54% reduce pricing compare to on-demand.
+      - Can't be modify
+      - Can be exchanged during the term for another class convertible within new attributes 
+        - Instance family 
+        - Instance type 
+        - Platform 
+        - Scope 
+        - Tenancy 
+      - Can't be bought or sold in RI marketplace
+
+    *RI Marketplace allow you to sell your unused Standard RI 
+     - Reserved Instances can be sold only after they have been active for at least 30 days and AWS has received the upfront payment (if applicable)
+     - To sell Reserved Instances, you must have a U.S. bank account
+     - The Reserved Instance must have at least one full month remaining in its term to be eligible for sale
+     - You will continue to receive the pricing and capacity benefits of the RI until it is sold and the transaction is completed
+     - Your company name (and address if requested) will be shared with the buyer for tax purposes
+     - As a seller, you can only set the upfront price of the Reserved Instance
+       The usage price and configuration (instance type, Availability Zone, platform, etc.) cannot be changed and remain the same as when the RI was originally purchased
+     - The remaining term length will be rounded down to the nearest month
+       for example if an RI has 9 months and 15 days remaining, it will appear as 9 months in the marketplace.
+     - You may sell up to $20,000 worth of Reserved Instances per year.
+       If you need to sell more than this limit, additional approval may be required. 
+     - Reserved Instances in the AWS GovCloud region cannot be sold on the Reserved Instance Marketplace.
+
+  - Payment options:                                             #greater upfront = greater saving
+    - All Upfront
+      Full payment at start of the term. 
+
+    - Partial Upfront 
+      A portion of cost must be paid upfront and the remaining hours in term are billed at a discounted hourly rate.
+
+    - No Upfront 
+      You are billed a discounted hourly rate for every hour within the term, regardless of whatever reserved instance is being used.
+
+• Spot (Biggest Savings)                                         #up to 90% off
+  - AWS has unused compute capacity that they want to maximize utility of their idle servers
+  - Request spare computing capacity 
+  - Flexible start and end times 
+  - Can handle interruptions (server randomly stopping and starting)
+  - For non-critical background jobs
+  - If your instance is terminated by AWS, you don't get charged for a partial hour of usage 
+  - If you terminated an instance, you will still be charged for any hour that it ran
+  
+  *AWS Batch is an easy and convenient way to use spot pricing 
+
+• Dedicated 
+  - Dedicated servers 
+  - Can be on-demand or reserved or spot 
+  - When you need a guarantee of isolate hardware (enterprise requirements)
+
+• AWS Saving Plan 
+  - Another way to save but can be used for more than just EC2
+  - Commit to over a 1 or 3 year term 
+  - You can choose option payment All Upfront, Partial Upfront or No Upfront
+  - There are 3 type of saving plan: 
+    - Compute Saving Plans
+      Provide the most flexibility and help reduce your cost up to 66%.
+      These plans automatically apply to EC2 instance usage, AWS Fargate and AWS Lambda service usage regardless of instance family, size, AZ, region, OS or tenancy.
+
+    - EC2 Instance Saving Plans 
+      Provide the lowest price, offering saving up to 72% in exchange for commitment to usage of individual instance families in a region.
+      Automatically reduce your cost on selected instance family in that region regardless of AZ, size, OS or tenancy.
+      Give you flexibility to change your usage between isntances within a family in that region.
+
+    - SageMaker Saving Plans
+      Help you reduce SageMaker cost up to 64%.
+      Automatically apply to SageMaker usage regardless of instance family, size, component or AWS region.
+
+*best saving for EC2 on 3 year long term
+ 1. EC2 Instance Savings Plans 
+    - Only commit to instance family m, r, c 
+    - Commit to region
+    - Not flexible across instance families
+
+ 2. Reserved
+    - Commit to instance type 
+    - Commit to region or AZ
+    - Lock to define instance type
+
+ 3. Compute Saving Plans
+    - When you need maximum flexibility and cannot lock yourself to a specific EC2 instance family
+    - For example today using r7i, next year m7i or c7i
+
+##Create EC2 
+1. Create EC2 
+   EC2 > Instances > Instance > Launch instances > 
+
+   Amazon Machine Image (AMI)    : Amazon Linux 2 AMI 
+   Instance Type                 : t2 
+   Number of instances           : 1
+   Purchasing option             : false
+   Network                       : vpc-bd9bdcc7 
+   Subnet                        : No preference 
+   Auto-assign Public IP         : Use subnet setting (Enable)
+   Placement group               : false
+   Capacity Reservation          : Open 
+   Domain join directory         : No directory 
+   IAM role                      : None 
+   Shutdown behavior             : Stop
+   Stop - Hibernate behavior     : false 
+   Enable termination protection : false 
+   Monitoring                    : false 
+   Tenancy                       : Shared - Run a shared hardware instance 
+   Elastic inference             : false 
+   Credit spesification          : false
+
+   *ec2 using tag name to create name, for example tag 'Name = my-ec2'
+
+2. Create IP Public via Elastic IP 
+   EC2 > Network & Security > Elastic IPs > Allocate Elastic IP address >
+
+   Network Border Group     : us-east-1 
+   Public IPv4 address pool : Amazon's pool of IPv4 addresses
+
+3. Attach IP Public Elastic IP to EC2 
+   EC2 > Network & Security > Elastic IPs > Your Elastic IPs > Actions > Associate Elastic IP address >
+
+   Elastic IP address: 34.199.121.116
+   Resource type      : instance 
+   instance           : i-0725... (EC2)
+   Private IP Address : 172.31.20.220 (EC2)
+
+4. Create AMI
+   EC2 > Instances > Instance > Your EC2 > Actions > Image and templates > Create image > 
+
+   Image name        : my-ec2-000
+   Image description : My apache server
+   No reboot         : False 
+   Instance volumes  : Volume type = EBS, Device = /dev/xxx, Snapshot = Create new snapshot from instance, size = 8, Volume type = EBS General Purpose SSD, IOPS = 100, Throughput = '', Delete on termination = Enable, Encrypted = Enable 
+   Tags              : Tag image and snapshots together
+
+   *will be saved on EC2 > Images > AMIs 
+
+5. Create Launch Template  
+   EC2 > Instances > Launch Templates > Create launch templates > 
+
+   Launch template name               : MyApacheServer 
+   Provide guidance to help me set up a template that I can use with EC2 auto scalling : False 
+   Amazon machine image (AMI)         : my-ec2-000
+   Instance type                      : t2.micro 
+   Key pair (login)                   : Don't include in launch template 
+   Network settings 
+   Networking platform                : Virtual Private Cloud (VPC)
+   Security groups                    : my-ec2-sg 
+   Advanced details 
+   Purchasing option 
+   Request Spot Instances             : False 
+   IAM instance profile               : MySSMEEC2Role
+   Shutdown behaviour                 : Don't include in launch template 
+   Stop - Hibernate behaviour         : Don't include in launch template 
+   Termination protection             : Don't include in launch template 
+   Detailed CloudWatch monitoring     : Don't include in launch template 
+   Elastic GPU                        : Don't include in launch template 
+   Elastic inference 
+   Add Elastic Inference accelerators : False 
+   Credit spesification               : Don't include in launch template 
+   Placement group name               : Don't include in launch template 
+   EBS-optimized instance             : Don't include in launch template 
+   Capacity reservation               : Don't include in launch template 
+   Tenancy                            : Don't include in launch template 
+   RAM disk ID                        : Don't include in launch template 
+   Kernel ID                          : Don't include in launch template 
+   Nitro Enclave                      : Don't include in launch template 
+   License configuration              : 
+   Metadata accessible                : Don't include in launch template 
+   Metadata response hop limit        : 
+   User data                          :
+
+6. Create EC2 from Launch Template AMI 
+   EC2 > Instances > Launch Templates > Your launch template > Actions > Launch instance from template >
+
+   Source template                    : MyApacheServer
+   Source template version            : 1 (Default)
+   Number of instances                : 1
+   AMI                                : my-ec2-000
+   Instance type                      : t2.micro 
+   Key pair (login)                   : key pair name = my-ec2-instance 
+   Network settings 
+   Networking platform                : Virtual Private Cloud (VPC)
+   Subnet                             : Template or default value
+   Security groups                    : my-ec2-sg 
+   Advanced details 
+   Purchasing option 
+   Request Spot Instances             : False 
+   IAM instance profile               : MySSMEEC2Role
+   Shutdown behaviour                 : Don't include in launch template 
+   Stop - Hibernate behaviour         : Don't include in launch template 
+   Termination protection             : Don't include in launch template 
+   Detailed CloudWatch monitoring     : Don't include in launch template 
+   Elastic GPU                        : Don't include in launch template 
+   Elastic inference 
+   Add Elastic Inference accelerators : False 
+   Credit spesification               : Don't include in launch template 
+   Placement group name               : Don't include in launch template 
+   EBS-optimized instance             : Don't include in launch template 
+   Capacity reservation               : Don't include in launch template 
+   Tenancy                            : Don't include in launch template 
+   RAM disk ID                        : Don't include in launch template 
+   Kernel ID                          : Don't include in launch template 
+   Nitro Enclave                      : Don't include in launch template 
+   License configuration              : 
+   Metadata accessible                : Don't include in launch template 
+   Metadata response hop limit        : 
+   User data                          :

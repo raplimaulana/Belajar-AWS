@@ -1,0 +1,11 @@
+### STATE MACHINE AND AWS STEP FUNCTION ###
+
+What is state machine?
+Abstract model which decide how one state move to another based in a series of conditions.
+Thinks of state machine like a flow chart.
+
+AWS Step Function 
+- Coordinate multiple AWS services into serverless workflow 
+- A graphical console to visualize component of your application as a series of steps 
+- Automatically trigger and track each step and retries when there are error, so your application execute in order and as expected every time 
+- Logs the state of each step, so when things go wrong, you can diagnose and debug problem quickly 

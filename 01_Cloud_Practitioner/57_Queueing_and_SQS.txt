@@ -1,0 +1,12 @@
+### QUEUEING AND SQS ###
+
+What is message system?
+Used to provide asynchronous communication and decouple processes via messages / events.
+From sender (producer) to receiver (consumer).
+
+What is queueing system?
+Messaging system that generally will delete message once they are consumed.
+Simple communication and no real-time.
+
+Simple Queueing Service (SQS) is fully managed queueing service that enable you to decouple and scale microservices, distributed system and serverless application.
+e.g: you need to queue up transaction emails to be sent.

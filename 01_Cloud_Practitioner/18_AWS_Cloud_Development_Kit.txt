@@ -1,0 +1,25 @@
+### AWS CLOUD DEVELOPMENT KIT ###
+
+AWS Cloud Development Kit (CDK) allow you to use your favorite language to write Infrastructure as Code (IaC).
+AWS CDK is powered by CloudFormation (it generates out CloudFormation templates).
+AWS CDK has a large library of reusable cloud components called CDK Construct (https://constructs.dev).
+AWS CDK comes with it's own CLI.
+AWS CDK Pipelines to quickly setup CI/CD pipelines for CDK projects.
+AWS CDK has a testing framework for Unit and Integration testing.
+
+*AWS CDK looks similiar, but the key difference is CDK ensure idempotent of your infrastructure
+
+##Using AWS CDK 
+1. Create Cloud9 
+   Cloud9 > Create environment > 
+
+   Name                : CDKEexample
+   Environment type    : Create a new EC2 instance for environment (direct access)
+   Instance type       : t2.micro (1GiB RAM + 1 vCPU)
+   Platform            : Amazon Linux 2 
+   Cost-saving setting : After 30 minutes (default)
+
+2. Run your code using AWS CDK
+
+3. Check your CloudFormation 
+   CloudFormation > Stacks 

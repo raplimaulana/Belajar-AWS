@@ -1,0 +1,24 @@
+### HIGH PERFORMANCE COMPUTING SERVICES ###
+
+• Nitro System 
+  A combination of dedicated hardware and lightweight hypervisor enabling faster innovation and enhanced security.
+  All new EC2 instance type use Nitro System.
+
+  - Nitro Cards
+    Specialized cards for VPC, EBS, Instance Storage and controller card.
+
+  - Nitro Security Chips 
+    Integrated into motherboard.
+    Protect hardware resources.
+
+• Bare Metal Instance 
+  You can launch EC2 instance that have no hypervisor so you can run workloads directly on the hardware for maximum performance and control.
+  M5 and R5 EC2 instances run are bare metal.
+
+• Bottlerocket 
+  A cluster of hundreds of thousand of servers with fast connection between each of them with purpose of boosting computing capacity.
+  When you need a supercomputer to perform computational problems too large to run on a standard copmuters or would take to long.
+
+• AWS ParallelCluster
+  AWS-supported open source cluster management tool that makes it easy for you to deploy and manage High Performance Computing (HPC) clusters on AWS.
+  

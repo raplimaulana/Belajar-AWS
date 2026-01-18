@@ -1,0 +1,13 @@
+### AWS MARKETPLACE ###
+
+AWS Marketplace is a curated digital catalogue with thousands of software listing from independent software vendor.
+Easily find, buy, test and deploy software that already run on AWS.
+The product can be free to use or can have an associated charge, this charge becomes part of your AWS bill and once you pay, AWS Marketplace pay the provider.
+
+The sales channel for ISVs and Consulting Partners allows you to sell solutions to other AWS customers.
+Product can be offered as:
+- AMI 
+- AWS Cloudformation template 
+- SaaS offerings 
+- Web ACL 
+- AWS WAF rules

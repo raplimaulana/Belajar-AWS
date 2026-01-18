@@ -1,0 +1,6 @@
+### AWS DATABASE MIGRATION SERVICE ###
+
+AWS Database Migration Service (DMS) allow you to quickly and securly migrate one database to another.
+DMS can be used to migrate your on-premise database to AWS.
+
+AWS Schema Conversion Tool is used in many cases to automatically convert a source database schema to target database schema.

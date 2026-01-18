@@ -1,0 +1,42 @@
+### PROVISIONING SERVICES ###
+
+What is provisioning?
+Provisioning is allocation or creation of resources and services to a customer.
+AWS Provisioning Services are responsible for setting up then managaing those AWS services.
+
+• Elastic Beanstalk (EB)
+  Platform as a Service (PaaS) to easily deploy web applications.
+  EB will provision various AWS services including EC2, S3, SNS, CloudWatch, Ec2 Auto Scalling Groups and ELB.
+  If you have ever used Heroku it AWS equivalent.
+
+• AWS OpsWorks 
+  Configuration management service that also provides managed instances of open-source configuration managed software Chef and Puppet.
+
+• CloudFormation 
+  Infrastructure modelling and provisioning service.
+  Automate provisioning AWS services by writing CloudFormation templates in either JSON or YAML files.
+  This known as Infrastructure as Code (Iac).
+
+• AWS QuickStarts 
+  Pre-made packages that can launch and configure your AWS compute, network, storage and other services required to deploy a workloads on AWS.
+
+• AWS Marketplace 
+  A digital catalogue of thousands of software listing from independent software vendors you can use to find, buy, test and deploy software.
+
+• AWS Amplify 
+  A mobile and web appliation framework that will provision multiple AWS services as your backend.
+
+• AWS App Runner 
+  Fully managed service that makes it easy for developer to quickly deploy containerized web applications and API at scale with no prior infrastructure experience required.
+
+• AWS Copilot 
+  CLI that enable customer to quickly launch and easily manage containerized application on AWS.
+
+• AWS CodeStar 
+  Provides a unified UI, enabling you to easily manage your software development activities in one place.
+  Easily launch a common type of stacks e.g. LAMP.
+
+• AWS Cloud Development Kit (CDK)
+  Infrastructure as Code (IaC) tool that allow you to use your favorite programming language.
+  Generates out CloudFormation templates as the means for IaC.
+  

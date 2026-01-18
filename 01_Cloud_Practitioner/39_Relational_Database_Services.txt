@@ -1,0 +1,18 @@
+### RELATIONAL DATABASE SERVICES ###
+
+• Relational Database Service (RDS)
+  Relational database service that support multile SQL engines.
+  Relatiional is synonymous with SQL and Online Transactional Processing (OLTP).
+  RDS support SQL engine like MYSQL, MariaDB, Postgres (PSQL), Oracle, Microsoft SQL Server, Aurora.
+
+• Aurora 
+  Fully managed database of either MySQL (5x faster) and PSQL (3x faster) database.
+  When you want a highly available, durable, scalable and secure relational database for MySQL and Postgres.
+
+• Aurora Serverless 
+  Serverless on-demand version of Aurora.
+  When you want "most" of the benefit of Aurora but can trade to have cold-start or you don't have lots of traffic demand.
+
+• RDS on VMware 
+  Allow you to deploy RDS supported engines to on-premise datacenter (Datacenter must be using VMware for server virtualization).
+  When you want database managed by RDS on your own datacenter.

@@ -1,0 +1,39 @@
+### APPLICATION INTEGRATION SERVICES ###
+
+• Simple Queue Service (SQS)
+  Queueing message service that send event to queue.
+  Other application pull the queue for messages.
+  Commonly used for backgground job.
+
+• Simple Notification Service (SNS)
+  Pub-sub system that push message from publisher to subscriber.
+  Send notification via various format such as plaintext email, HTTP/S webhook, SMS, SQS and Lambda.
+
+• Amazon MQ 
+  Managed message broker service that use Apache ActiveMQ
+
+• Managed Kafka Service (MKS)
+  Fully managed Apache Kafka service.
+
+• Kinesis
+  Real-time streaming data service.
+  Create producer which send data to stream.
+  Multiple consumer can consume data within stream.
+  Use for real-time analytic, cllick streams and ingesting data from a fleet of IoT device.
+
+• API Gateway 
+  Fully managed service for developer to create, publish, maintain, monitor and secure API.
+  You can create API endpoint and route them to AWS services.
+
+• Step Functions 
+  Coordinate multiple AWS services into serverless workflow.
+  Create logical step.
+  Easily share data among Lambda (have a group of Lambda wait for each other). 
+  Also work with Fargate Tasks.
+
+• EventBridge (CloudWatch Event) 
+  Severless event bus that make it easy to connect application together from your own apllication, third-party services and AWS services.
+
+• AppSync 
+  Fully managed GraphQL services. 
+  GraphQL is an open source agnostic query adaptor that allow you to query data from many different data source.

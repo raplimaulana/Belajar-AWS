@@ -1,0 +1,20 @@
+### AWS CONTROL TOWER ###
+
+AWS Control Tower (Formly AWS Landing Zones) help enterprise quickly setup a secure AWS multi account.
+Provides you with a baseline environment to get started with a multi-account architecture.
+
+• Landing Zone 
+  Baseline environment following well-architected and best-practice to start launching production ready workloads.
+  - AWS SSO enable 
+  - Centralized logging for AWS CloudTrail
+  - Cross-account security auditing 
+
+• Account Factory 
+  - Automate provisioning of new account in your organization 
+  - Standardize provisioning of new account with pre-approved account configuration 
+  - Configure your account factory with pre-approved network configuration and region selections
+  - Enable self-service for your builder to configure and provision new account using AWS Service Catalog 
+
+• Guardrails 
+  Pre-packaged governance rule for security, operation and compliance that customer can select and apply enterprise wide or to spesific group of account 
+  

@@ -1,0 +1,14 @@
+### HARDWARE SECURITY MODULE ###
+
+Hardware Security Module (HSM) is a piece of hardware designed to store encryption keys.
+HSM hold keys in memory and never write them to disk.
+
+• AWS Key Management Service (KMS) 
+  Multi-tenant HSM.
+  Multiple customer virtually isolated on an HSM.
+  FIPS 140-2 level 2 compliant.
+
+• AWS CloudHSM 
+  Single-tenant HSM.
+  Single customer on a dedicated HSM.
+  FIPS 1402 level 3 compliant.

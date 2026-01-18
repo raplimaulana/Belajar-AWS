@@ -1,0 +1,23 @@
+### CLOUDWATCH ###
+
+##Billing Alarm 
+CloudWatch > Create alarm > 
+
+Metric      
+Graph                            : Select metric > Billing > Total Estimated Charge > USD > Select metric 
+Graph      
+Namespace                        : AWS/Billing 
+Metric name                      : EstimatedCharges 
+Currency                         : USD 
+Statistic                        : Maximum 
+Period                           : 6 hours
+Condition
+Threshold type : Static 
+Whenever EstimatedCharges is ... : Greater > threshold
+Than ...                         : 50 USD 
+Alarm state trigger              : In alarm 
+Select SNS topic                 : Create new topic 
+Create new topic...              : MyBillingAlarm
+Email endpoints that will receive the notification : rapli.maulana@gmail.com 
+Add name and description 
+Alarm name                       : MySimpleBillingAlarm

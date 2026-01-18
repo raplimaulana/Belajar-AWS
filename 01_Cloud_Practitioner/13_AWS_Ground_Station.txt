@@ -1,0 +1,13 @@
+### AWS GROUND STATION ###
+
+AWS Ground Station is a fully managed service that let's you control satelite communications, process data and scale your operations without having to worry about building or managing your own ground station infrastructure.
+
+Use case for Ground Station:
+- Weather forecasting 
+- Surface imaging 
+- Communications 
+- Video broadcast 
+
+To use Ground Station:
+1. You schedule a Contact (select satelite, ground location, start and end time).
+2. Use AWS Ground Station EC2 AMI to launch EC2 instance that will uplink nd downlink data during contact or receive downlinked data in an Amazon S3 bucket.

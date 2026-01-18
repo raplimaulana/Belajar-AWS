@@ -1,0 +1,35 @@
+### COMPUTING SERVICES ###
+
+• VM 
+  - Elastic Compute Cloud (EC2)
+    Allows you to launch VM.
+
+  - Amazon LightSail
+    When you need to launch a linux or windows server but don't have much AWS knowledge e.g. launch a Wordpress.
+
+• Container 
+  - Elastic Container Registry (ECR)
+    Repository for container image.
+
+  - Elastic Container Service (ECS)
+    Container orchestration service that support Docker containers.
+
+    But ECS needs compute to run containers:
+    - EC2 launch type 
+      you provide EC2 servers (VMs).
+
+    - Fargate launch type 
+      AWS provides the compute for you (serverless).
+
+  - ECS Fargate 
+    Serverless orchestration container service.
+
+  - Elastic Kubernetes Service (EKS)
+    Fully managed Kubernetes service.
+
+• Serverless
+  - AWS Lambda 
+    Serverless function service.
+    Run code without provisioning or managing server.
+    Upload small piece of code, choose much memory and how long function is allowed to run before timing out.
+    You charged based on runtime of serverless function rounded.

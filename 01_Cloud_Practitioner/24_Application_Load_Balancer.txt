@@ -1,0 +1,90 @@
+### APPLICATION LOAD BALANCER ###
+
+##Create Application Load Balancer  
+
+1. Create Security Group EC2
+   EC2 > Instances > Network & Security > Security Groups > Create security group > 
+
+   Inbound rules  : Type = SSH, Protocol = TCP, Port range = 22, Source = Custom, 172.31.0.0/16                              #Controls what traffic is allowed to enter the instance                 
+                    Type = Custom TCP, Protocol = TCP, Port range = 3000, Source = Anywhere-IPv4, 0.0.0.0/0
+
+   Outbound rules : Type = All traffic, Protocol = All, Port range = All, Source = Custom, 0.0.0.0/0                         #Controls what traffic is allowed to enter the instance
+
+   *example: instance-product  = 172.31.0.10:3000/product
+             instance-checkout = 172.31.0.22:3000/checkout
+
+2. Create Target Group 
+   EC2 > Load Balancing > Target Groups > Create target groups > 
+
+   Choose a target type  : Instances 
+   Target group name     : my-tg-instance-product
+   Protocol              : HTTP 
+   Port                  : 3000 
+   VPC                   : vpc-bd9bdcc7 - 172.31.0.0/16 
+   Protocol version      : HTTP1
+   Health check protocol : HTTP 
+   Health check path     : / 
+
+3. Register Target Group 
+   EC2 > Load Balancing > Target Groups > REGISTER TARGET > 
+
+   Instance ID     : i-0bbf...
+   Name            : instance-product
+   Security groups : alb-security-group
+   Zone            : us-east-1a
+   Subnet ID       : subnet-b055...
+   Port            : 3000
+
+   *create 3 = my-tg-instance-product, my-tg-instance-checkout, my-tg-default
+
+4. Create Security Group ALB
+   EC2 > Instances > Network & Security > Security Groups > Create security group > 
+
+   Inbound rules  : Type = Custom TCP, Protocol = TCP, Port range = 443, Source = Anywhere-IPv4, 0.0.0.0/0
+
+   Outbound rules : Type = All traffic, Protocol = All, Port range = All, Source = Custom, 0.0.0.0/0                         #Controls what traffic is allowed to enter the instance
+
+5. Create Application Load Balancer 
+   EC2 > Load Balancing > Load Balancers > Create Load Balancer >
+
+   Load balancer type : Application Load Balancer 
+   Load balancer name : MyALB 
+   Scheme             : Internet-facing 
+   IP address type    : IPv4 
+   VPC                : vpc-bd9bdcc7 - 172.31.0.0/16 
+   Subnet             : us-east-1a - 172.31.80.0/20 
+   Security groups    : my-alb-sg 
+   Listener and routing 
+   Listener HTTP:443  : Protocol = HTTPS, Port = 443, Default action = my-tg-default 
+
+   *default rapli.com
+
+6. Add Path Routing on Application Load Balancer 
+   EC2 > Load Balancing > Load Balancers > MyALB > Listener rules > Add rule >
+
+   - rapli.com/product
+
+     Name                     : product             
+     Add condition            : Path
+     Rule condition type      : Path 
+     Path is                  : /product 
+     Actions 
+     Action types        
+     Forward to target groups : my-tg-instance-product
+     Weight                   : 1
+     Rule product             : 1
+
+   - rapli.com/checkout
+
+     Name                     : checkout      
+     Add condition            : Path
+     Rule condition type      : Path 
+     Path is                  : /checkout
+     Actions 
+     Action types        
+     Forward to target groups : my-tg-instance-checkout
+     Weight                   : 1
+     Rule product             : 2
+
+6. Access Service via DNS Name 
+   EC2 > Load Balancing > Load Balancers > Your load balancer > Description > DNS name 

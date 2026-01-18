@@ -1,0 +1,14 @@
+### AWS BUDGETS ###
+
+AWS Budgets give you ability to setup alerts if you exceed or are approaching your defined budget.
+You can create cost, usage or reservation budget.
+It can be tracked monthly, quarterly or yearly levels with custmizable start and end dates.
+You can create alert to notify via email when your threshold close to your current budget.
+
+Budgets without actions (just alerts/monitoring) are free.
+You can create up to 20.000 budgets total in your account and the basic monitoring/alerts don’t cost extra.
+Costs might apply action-enabled budgets like stopping resources or adjusting IAM policies when thresholds are met.
+The first 2 action-enabled budgets are free, beyond the first 2, each additional action-enabled budget costs extra (about $0.10 per day).
+
+*AWS Budgets               = cost management focused (Designed specifically for billing, cost, and usage control)
+ CloudWatch Billing Alerts = simple threshold alert

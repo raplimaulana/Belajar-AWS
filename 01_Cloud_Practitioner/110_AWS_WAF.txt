@@ -1,0 +1,17 @@
+### AWS WAF ###
+
+AWS Web Application Firewall (WAF) protect your web applications from common web exploits.
+Use a ruleset from a trusted AWS security partner in AWS WAF Rules Marketplace.
+AWS WAF can be attached to either CloudFront or an ALB.
+
+AWS WAF protect web applicatons from attack covered in OWASP top 10 most dangerous attack:
+- Injection 
+- Broken authentication 
+- Sensitive data exposure 
+- XML External Entities (XXE)
+- Broken access control 
+- Security missconfiguration
+- Cross Site Scripting (XSS)
+- Insecure deserialization 
+- Using component with known vulnerabilities 
+- Insufficient logging and monitoring

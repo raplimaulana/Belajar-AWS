@@ -1,0 +1,27 @@
+### POINT OF PRESENCE ###
+
+Point of Presence (PoP) is an intermediate location between an AWS region and end user, this location could be a datacenter or collection of hardware.
+For ASW, PoP is a datacenter owned by AWS or a trusted partner that is utilized by AWS services related for content delivery or expediated upload.
+
+PoP resource are:
+- Edge Locations 
+  Datacenter that hold cached (copy) on the most popular files like pages, images and video so that delivery of distance to end user are reduce.
+
+- Regional Edge Locations 
+  Datacenter that hold much larger caches of less-popular files to reduce a full round trip and also to reduce cost of transfer fees.
+
+Following AWS Services use PoP for content delivery or expediated upload:
+- Amazon CloudFront 
+  Amazon CloudFront is a Content Delivery Network (CDN) service that:
+  - You point your website to CloudFront so that it will route requests to nearest Edge Location cache
+  - Allow you to choose an origin such as a web server or storage that will be source of cached 
+  - Cache the contents of what origin would returned to various Edge Location around the world 
+
+- Amazon S3 Transfer Acceleration 
+  Allow you to generate a special URL that can be used by end user to upload files to a nearby Edge Location. 
+  Once a file is uploaded to an Edge Location, it can move much faster within AWS Network to reach S3.
+
+- AWS Global Accelerator
+  Can find optimal path from end user to your web server.
+  AWS Global Accelerator are deplpyed within Edge Locations so you send user traffic to an Edge Location instead of directly to your web applicationn.
+ 

@@ -1,0 +1,80 @@
+### EKS ###
+
+##Create EKS 
+1. Create Role Cluster
+   IAM > Access management > Roles > Create role >
+
+   Select type of trusted entity : AWS service 
+   Choose a use case             : EKS - Cluster 
+   Role name                     : eks-cluster-role
+
+2. Create Role Node Group
+   IAM > Access management > Roles > Create role >
+
+   Select type of trusted entity : AWS service 
+   Choose a use case             : EC2 
+   Attach permission policies    : filter policies - AmazonEC2ContainerRegistryReadOnly
+                                   filter policies - AmazonEKS_CNI_Policy
+                                   filter policies - AmazonEKSWorkerNodePolicy
+   Role name                     : eks-node-group-role
+
+3. Create EKS Cluster
+   Elastic Kuberbernetes Service > Clusters > Create Cluster > Add cluster >
+
+   Name                    : my-eks-cluster 
+   Kubernetes version      : 1.32
+   Cluster service role    : eksClusterRole
+   VPC                     : vpc-031...
+   Subnets                 : subnet-04ba... us-east-1a (172.31.16.0/20)
+                             subnet-0b01... us-east-1b (172.31.32.0/20)
+                             subnet-0d8c... us-east-1c (172.31.0.0/20)
+                             subnet-0c74... us-east-1d (172.31.80.0/20)
+   Security groups         : sg-02a3...
+   Choose cluster IP address family              : IPv4
+   Configure Kubernetes service IP address range : False
+   Cluster endpoint access : Public 
+   CIDR block              : 0.0.0.0/0
+   Control plane logging 
+   API server              : False 
+   Audit                   : False 
+   Authenticator           : False 
+   Controller manager      : False 
+   Scheduler               : False 
+   Select add-ons          : kube-proxy, AWS VPC CNI, CoreDNS, External DNS, Metrics Server
+
+4. Create EKS Node Group
+   Elastic Kuberbernetes Service > Clusters > Your cluster > Compute > Add node group >
+
+   Name                    : my-node-group 
+   Node IAM role           : eks-node-group-role
+   Node group compute configuration 
+   AMI type                : Amazon Linux 2 (AL2_x86_64)
+   Capacity type           : On-Demand 
+   Instance types          : t3.medium 
+   Disk size               : 20 GiB
+   Node group scalling configuration 
+   Desired size            : 2 nodes 
+   Minimum size            : 1 nodes
+   Maximum size            : 2 nodes 
+   Node group update configuration 
+   Maximum unavailable     : Number 
+   Value                   : 1 node
+   Node group network configuration 
+   Subnets                 : subnet-04ba... us-east-1a (172.31.16.0/20)
+                             subnet-0b01... us-east-1b (172.31.32.0/20)
+                             subnet-0d8c... us-east-1c (172.31.0.0/20)
+                             subnet-0c74... us-east-1d (172.31.80.0/20)
+
+5. Connect Kubectl via EC2 Bastion (Jumphost)
+
+   sudo yum install -y awscli
+   curl -o kubectl https://s3.us-west-2.amazonaws.com/amazon-eks/1.29.0/2024-06-28/bin/linux/amd64/ku bectl
+   chmod +x ./kubectl
+   sudo mv ./kubectl /usr/local/bin/kubectl
+   aws eks --region <REGION> update-kubeconfig --name <NAMA_CLUSTER>
+   kubectl get nodes -A
+
+6. Install Rancher on EC2 
+
+   docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher:latest
+   docker logs [rancherContainerID] 2>&1 | grep "Bootstrap Password:"

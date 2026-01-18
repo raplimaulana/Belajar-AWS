@@ -1,0 +1,39 @@
+### CLOUD ARCHITECTURE TERMINOLOGIES ###
+
+What is Solution Architect?
+A role in technical organization that architects a technical solution using multiple system via researching, documentation and experimentation.
+
+What is Cloud Architect?
+A solution architect that is focused solely on architecting solution using cloud services.
+
+A cloud architect need to understanf the following term and factor them into their designed architecture based on business requirements:
+• Availability (High Availability)
+  Your ability for your service to remain available by ensuring there is no single point of failure and secure a certain level of performance.
+  e.g: Elastic Load Balancer 
+
+• Scalability 
+  Your ability to increase your capacity based on increasing demand of traffic, memory and computing power.
+  Your ability to grow rapidly or unimpeded.
+
+  - Vertical Scalling 
+    Upgrade to a bigger server.
+
+  - Horizontal 
+    Add more server of the same size.
+
+• Elasticity 
+  Your ability to automatically increase or decrease your capacity based on current demand of traffic, memory and computing power.
+  Your ability to shrink and grow to meet the demand.
+
+• Fault Tolerance
+  Your ability for your service to prevent of failure.
+  Fail over is when you have a plan to shift traffic to a redundant system in case the primary system fails.
+  e.g: RDS Multi-AZ
+
+
+• Disaster Recovery (High Durable)
+  Your ability to recover from a disaster and to prevent the loss of data.
+  Solutions that recover from a disaster is know as Disaster Recovery (DR).
+  e.g: CloudEndure Disaster Recovery
+
+

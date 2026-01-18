@@ -1,0 +1,57 @@
+### AWS CONFIG ###
+
+What is change management?
+Change management in context of cloud infrastructure is when we have formal process to:
+- Monitor changes 
+- Enforce changes
+- Remediate changes 
+
+What is Compliance as Code (CaC)?
+Compliance as Code is when we utilize progamming to automate the monitoring, enforcing and remediating changes to stay compliant with a compliance program or expected configuration.
+
+AWS Config is a Compliance as Code (CaC) framework that allow us to manage change in your AWS account on a per region basis.
+
+When should you use AWS Config?
+- I want this resource to stay configured a spesific way for compliance 
+- I want to keep track of configuration changes to resources 
+- I want a list of all resources within a region 
+- I want to use analyze potential security weaknesses and need detailed historical information 
+
+##Create AWS Config 
+1. Create AWS Config 
+   Config > 1-click setup > 
+
+   Resource types to record : Record all resources supported in this region 
+   Include global resources : False 
+   AWS Config role          : Use an existing AWS Config service-linked role 
+   Delivery method          
+   Amazon S3 bucket         : Choose a bucket from your account 
+   S3 bucket name           : config-bucket-31620... 
+   Amazon SNS topic         : False 
+
+2. Create template (optional)
+   Config > Conformance packs > Deploy conformance pack > 
+
+   Specify template 
+   template details         : Use sample template 
+   Sample template 
+   Select a sample template : *choose sample template
+
+3. Create Rule 
+   Config > Rules > Add rule >
+
+   Select rule type          : Add AWS managed rule = s3-account-level-public-access-blocks
+   Trigger
+   When configration changes : True 
+   Periodic                  : False 
+   Scope of changes          : Resources 
+   Resources 
+   Resources category        : All resource categories 
+   Resource type             : Multiple Selected - AWS S3 AccountPublicAccessBlock 
+   Parameter                 : IgnorePublicAcls = True 
+                               BlockPublicPolicy = true 
+                               BlockPublicAcls = True 
+                               RestrictPublicBuckets = True 
+
+4. Change Rule
+   Config > Rules > Choose your rule > Actions > Manage remediation > 

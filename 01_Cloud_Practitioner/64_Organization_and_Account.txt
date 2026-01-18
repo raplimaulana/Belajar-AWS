@@ -1,0 +1,17 @@
+### ORGANIZATION AND ACCOUNT ###
+
+AWS Organization allow creation of new AWS account.
+Centrally manage billing, control access, compliance, security and share resources accross your AWS account.
+
+• Root Account User 
+  Single sign in identity that has complete access to all AWS services and resources in an account.
+  Each account has a Root Account User.
+
+• Organization Units 
+  Group of AWS account within an organization which can also contain other organizational unit (creating herarki).
+
+• Service Control Policies 
+  Give central control over allowed permission for all account in your organization, helping to ensure your account stay within your organization guidelines.
+
+*AWS Organization must be turn on, once turn on it cannot be turned off
+ You can create as many AWS account as you like, one account will master (root) account 

@@ -1,0 +1,31 @@
+### AUTO SCALING GROUP ###
+
+You can’t directly “attach” an existing EC2 instance to an Auto Scaling Group (ASG).
+But you can recreate or migrate it into an ASG.
+Create an AMI from your existing EC2, then create an Auto Scaling Group from the launch template
+
+##Create Auto Scalling Group 
+EC2 > Auto Scaling > Auto Scaling Groups > Create Auto Scaling group > 
+
+Auto Scaling group name        : MyASG 
+Launch template                : MyApacheServer 
+Version                        : Default (1)
+VPC                            : vpc-bd9bdcc7 - 172.31.0.0/16 
+Availability Zones and subnets : us-east-1a - 172.31.80.0/20 
+                                 us-east-1b - 172.31.16.0/20
+                                 us-east-1c - 172.31.32.0/20
+Load balancing                 : No load balancer 
+Healthcheck type               : EC2 
+Healthcheck grace period       : 300 seconds
+Group size 
+Desired capacity               : 2 
+Minimum capacity               : 1
+Maximum capacity               : 3
+Scaling policies               : Target tracking scaling policy 
+Scaling policy name            : Target Tracking Policy 
+Metric type                    : Average CPU Utilization 
+Target value                   : 50
+Instance need seconfs warm up before including i metric :
+Disable scale in to create only a scale-out policy      : False 
+Enable instance scale-in protection                     : False 
+ 

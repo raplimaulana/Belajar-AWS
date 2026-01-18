@@ -1,0 +1,14 @@
+### AWS DIRECT CONNECT ###
+
+AWS Direct Connect is a private/dedicated connection between your datacenter, office, co-location and AWS.
+Co-location (carrier hotel) is a data center where equipment, space and bandwidth are available for rental to retail customers.
+
+Direct Connect Locations are trusted partnered datacenters that you can establish a dedicated high speed, low latency connection from your on-premise to AWS.
+
+Direct Connect has two very fast network connection options:
+- Lower bandwidth 
+  50MBps - 500MBps 
+
+- Higer bandwidth 
+  1 GBps - 10 GBps 
+

@@ -1,0 +1,5 @@
+### AWS EVALUATION MIGRATION ###
+
+AWS Migration Evaluator (formly known as TSO logic) is an estimate tool used to determine an organiation existing on-premises cost, so it can compare it against AWS costs for planned cloud migration.
+AWS Migration Evaluator use an Agentless Collector to collect data from your on-premise infrastructure to extract your on-premises cost.
+ 

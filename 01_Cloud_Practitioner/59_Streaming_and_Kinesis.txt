@@ -1,0 +1,7 @@
+### STREAMING AND KINESIS ###
+
+What is streaming?
+Multiple consumer can react to events (message) in real time.
+Events live in stream for long period of time, so complex operations can be applied.
+
+Amazon Kinesis is fully managed sollution for collecting, processing and analyzing streaming data in cloud.

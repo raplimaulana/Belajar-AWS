@@ -1,0 +1,29 @@
+### LOGGING SERVICES ###
+
+• CloudTrail 
+  Logs all API call (SDK, CLI) between AWS services.
+  e.g: who created this bucket?, Who spun up that expensive EC2 instance?, Who launched this SageMaker Notebook?
+
+• CloudWatch 
+  Collection of multiple services.
+  - CloudWatch Alarms 
+    Trigger notifications based on metrics.
+
+  - CloudWatch Logs 
+    A centralized place to store your cloud services log data or application logs.
+
+  - CloudWatch Metrics 
+    Represent a time-ordered set of data points.
+    A variable to monitor.
+
+  - CloudWatch Events (EventBridge)
+    Trigger an event based on a condition.
+    e.g: ever hour take snapshot of server.
+
+  - CloudWatch Dashboard 
+    Create visualization based on metrics. 
+
+• AWS X-Ray 
+  Distributed tracing system.
+  You can use it to pinpoint issues with your microservices.
+  See how data moves from one app to another, how long it took to move and if it failed to move forward.

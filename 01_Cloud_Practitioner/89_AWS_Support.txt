@@ -1,0 +1,24 @@
+### AWS Support ###
+
+AWS Support is a managed support service from Amazon Web Services that helps customers operate, troubleshoot, and optimize their AWS environments.
+It provides technical assistance, best practices, and faster response times depending on the support plan you choose.
+
+##TAM
+Technical Account Manager (TAM) provide both proactive guidance and reactive support to help you succed with your AWS journey.
+TAM are available at enterprise support tier.
+
+What does TAM do?
+- Build solutions, provide technical guidance and advocate for customer 
+- Ensure AWS environment remain operationally healthy and reducing cost and complexity
+- Develop trusting relationships with customer, understanding their business needs and technical chalanges 
+- Using your technical acumen and customer obsession, you'll drive technical discussions regarding incident, trade-off and risk management 
+- Consult with a range of partner from developer through to C-suite executives 
+- Collaborates  with AWS solution architect, business developer, professional service consultant and sales account manager 
+- Proactively find opportunities for customer to gain additional value from AWS 
+- Provide detailed review of service disruption, metrics and detailed prelaunch planning 
+- Being Part of a wider enterprise support team providing post-sales, consultative expertise 
+- Solve a variety of problem across different customers as they migrate their workloads to cloud 
+- Uplift customer capability by running workshop, brown bag sessionss, etc
+
+##Create AWS Support 
+Support > Support Center > Open support cases > create case  

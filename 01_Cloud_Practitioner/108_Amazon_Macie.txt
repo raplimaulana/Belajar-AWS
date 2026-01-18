@@ -1,0 +1,19 @@
+### AMAZON MACIE ###
+
+Amazon Macie is a fully managed service that continuously monitor S3 data access activity for anomalies and generates detailed alerts when it detects risk of unauthorized access or inadvertent data leaks.
+Amazon Macie works by uses ML to analyze your CloudTrail logs.
+Amazon Macie will identify your most at-risk users which could lead to a compromise.
+
+Amazon Mazie has variety of alerts:
+- Anonymized access 
+- Config compliance 
+- Credential loss 
+- Data compliance 
+- File Hosting 
+- Identify enumeration 
+- Location anomaly 
+- Open permissions 
+- Previlege escalation 
+- Ransomware 
+- Service disruption 
+- Suspicious access 

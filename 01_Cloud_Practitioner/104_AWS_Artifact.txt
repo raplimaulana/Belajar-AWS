@@ -1,0 +1,7 @@
+### AWS ARTIFACT ###
+
+AWS Artifact is a self-serve portal for on-demand access to AWS compliance reports.
+You can select report then download the report as file spreadsheet format.
+
+##Launch AWS Artifact 
+Artifact > View reports 

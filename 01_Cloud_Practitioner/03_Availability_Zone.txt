@@ -1,0 +1,37 @@
+### AVAILABILITY ZONES ###
+
+Availability Zone (AZ) is physical location made up of one or more datacenters.
+Datacenter is a secured building that contains hundreds of thousands of computers.
+A region generally contain 3 AZ.
+AZ are represented by region code followed by letter e.g. us-east-1a.
+us-east-1 region has the most AZ of any region (has 6 AZ).
+
+Datacenter within a region will be isolate from each other (different building), but they close enough to provide low latency.
+It's common practice to run workloads at least 3 AZ to ensure services remain available in case one or two datacenters fail (high availability).
+
+##Subnet
+A subnet is associated with an AZ.
+You never choose AZ when launching resources, but you choose subnet which is associated to AZ.
+
+##Fault Tolerance 
+What is fault domain?
+A fault domain is a section of a network that is vulnerable to damage if a critical device or system fails.
+The purpose of fault domain is that if a failure occurs it will not cascade outside that domain, limiting the damage possible.
+
+Scope of fault domain could be:
+- Spesific server in a rack 
+- Entire rack in a datacenter 
+- Entire room in a datacenter 
+- Entire data center building
+
+What is fault level?
+A fault level is a collection of fault domains.
+e.g: - Fault Level = region us-east-1 
+     - Fault Domain = AZ us-east-1a, AZ us-east-1b 
+
+Each AWS region is designed to completely isolated from other region, this is achieves the greatest possibe fault tolerance and stability.
+Each AZ is isolated, but AZ in region are connected through low-latency links.
+Each AZ is designed as an independent failure zone (AWS describing fault domain as failure zone).
+
+Multi AZ for high availability.
+If an application is partitioned across AZ, company ar better isolated and protected from issues such as power outages, lighting strikes, earthquake, etc.

@@ -1,0 +1,13 @@
+### AWS VPN ###
+
+What is IPSec?
+Internet Protocol Security (IPSec) is a secure network protocol suite that authenticates and encrypt packet of data to provide secure encrypted communication between 2 computer over an Internet Protocol Network.
+It is used in VPN.
+
+AWS VPN let you establish a secure and private tunnel from your network or device to AWS global network.
+
+• AWS Site-to-Site VPN 
+  Securely connect on-premises network of branch office site to VPC.
+
+• AWS Cient VPN 
+  Securely connect user to AWS or on-premises network.

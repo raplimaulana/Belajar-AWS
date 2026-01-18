@@ -1,0 +1,12 @@
+### CLOUD9 ###
+
+Cloud9 is like VS Code on your AWS.
+
+##Create Cloud9 
+Cloud9 > Create environment > 
+
+Name                : CFNEexample
+Environment type    : Create a new EC2 instance for environment (direct access)
+Instance type       : t2.micro (1GiB RAM + 1 vCPU)
+Platform            : Amazon Linux 2 
+Cost-saving setting : After 30 minutes (default)

@@ -1,0 +1,42 @@
+### AWS FREE TIER ###
+
+AWS has a free tier which allows you to use AWS at no cost for first 12 months of signup or free usage of certainly monthly limit is over.
+
+AWS free tier:
+- EC2 
+  t2.micro 750 hours per month for 1 year.
+
+- RDS (MySQL or Postgres)
+  t2.db.micro 750 hours per month for 1 year.
+
+- ELB 
+  750 hours per month for 1 year.
+
+- CloudFront (Homepage Video)
+  50 GB data transfer out in total for 1 year.
+
+- Amazon Connect (Toll Free Number)
+  90 minutes of call time per month for 1 year.
+
+- Amazon ElasticCache (Caching)
+  cache.t3.micro 750 hours per month for 1 year.
+
+- Amazon ElasticSearch Service (Full Text Search)
+  750 hours per month for 1 year.
+
+- PinPoint (Campaign / Marketing Emails)
+  5.000 targeted user per month for 1 year.
+
+- SES (Email Sent by Your Web Application)
+  62.000 emails per month forever.
+
+- AWS CodePipeline (CI/CD)
+  1 pipeline free.
+
+- AWS CodeBuild (Building Code)
+  100 build minutes per month forever.
+
+- AWS Lambda 
+  1M free request per month.
+  3.2M seconds of compute time per month.
+  

@@ -1,0 +1,20 @@
+### AWS OUTPOSTS ###
+
+AWS Outposts is rack of servers running AWS infrastructure on your physical location.
+
+AWS Outposts comes in three form factors:
+- 42U 
+  AWS delivrs it to your preferred physical site fully assembled and ready to be rolled inti final position.
+  It is installed by AWS and the rack needs to be simply plugged into power and network.
+
+  *This a full rack of servers provided by AWS 
+
+- 1U
+  Suitable for 19-inch wide, 24-inch deep cabinets, AWS Graviton2 (up to 64 vCPU), 128 GiB memory, 4 TB of local NVMe storage.
+
+  *These are servers that you can place into your existing racks
+
+- 2U
+  Suitable for 19-inch wide, 36-inch deep cabinets, Intel processor (up to 128 vCPU), 256 GiB memory, 8 TB of local NVMe storage.
+
+  *These are servers that you can place into your existing racks

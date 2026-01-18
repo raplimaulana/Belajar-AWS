@@ -1,0 +1,29 @@
+### COST AND CAPACITY MANAGEMENT COMPUTING SERVICES ###
+
+What is cost management?
+How do we save money 
+
+what is capacity management?
+How do we meet the demand of traffic and usages though adding or upgrading servers 
+
+• EC2 Spot Instance, Reserved Instance and Saving Plan 
+  Way to save on computing, by paying up in full or partially, by committing to a yearly contracts or by being flexible about availability and interruption to computing service.
+
+• AWS Batch 
+  Plan, schedule and execute your batch computing workloads across the full range of AWS compute services.
+  Can utilize spot instance to save money.
+
+• AWS Compute Optimizer
+  Suggest how to reduce costs and improve performance by using machine learning to analyze you previous usage history.
+
+• EC2 Autoscalling Groups (ASG)
+  Automatically add or remove EC2 server to meet current demand of traffic.
+  Will save your money and meet capacity since you only run amount of servers you need.
+
+• Elastic Load Balancer (ELB)
+  Distribute traffic to multiple instance, can re-route traffic from unhealthy instance to healthy instances.
+  Can route traffic to EC2 instances running in different AZ.
+
+• AWS Elastic Beanstalk (EB)
+  Easily deploying web-applications without developers having to worry about setting up and understand the underlying AWS services.
+  Similiar to Heroku.

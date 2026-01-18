@@ -1,0 +1,86 @@
+### VPC ###
+
+Virtual Private Cloud (VPC) is a logically isolated section of AWS Network where you launch your AWS resources.
+
+##CIDR
+You choose a range of IP using CIDR range.
+e.g: CIDR range 10.0.0.0/16 = 65.536 IP addresses.
+
+##Subnet 
+Subnet is a logical partition of an IP network into multiple smaller network segments, breaking up IP range for vpc into smaller networks.
+e.g: subnet CIDR range 10.0.0.0/24 = 256 IP addresses.
+
+*Public Subnet  = one that can reach internet 
+ Private Subnet = one that cannot reach internet 
+
+##Create VPC 
+1. Create VPC 
+   VPC > Virtual Private Cloud > Your VPCs > Create VPC >
+
+   Name tag - optional : my-vpc-tutorial 
+   IPv4 CIDR block     : 10.0.0.0/16                   #verify on https://cidr.xyz 
+   IPv6 CIDR block     : No IPv6 CIDR block 
+   Tenancy             : Default 
+   Tags                : Name = my-vpc-tutorial 
+
+2. Create Subnet 
+   VPC > Virtual Private Cloud > Subnets > Create subnet >
+   
+   VPC
+   VPC-ID              : vpc-0b88... (my-vpc-tutorial)
+   Associated VPC CIDR : IPv4 CIDR = 10.0.0.0/16
+   Subnet settings 
+   Subnet 1 of 1 
+   Subnet name         : my-subnet-tutorial 
+   Availability Zone   : US East (N. Virginia) / us-east-1a 
+   IPv4 CIDR block     : 10.0.0.0/24
+   Tags                : Name = my-subnet-tutorial 
+
+3. Create Internet Gateway 
+   VPC > Virtual Private Cloud > Internet Gateways > Create internet gateway >
+
+   Name tag            : my-igw 
+   Tags                : Name = my-igw 
+
+4. Attach Internet Gateway to VPC 
+   VPC > Virtual Private Cloud > Internet Gateways > Your VPC > Actions > Attach to VPC >
+
+   Available VPCs      : vpc-0b88... (my-vpc-tutorial)
+
+5. Add Route Internet Gateway to VPC
+   VPC > Virtual Private Cloud > Internet Gateways > Your VPC > Route table > Edit route table association >                  #cara 1
+   VPC > Virtual Private Cloud > Internet Gateways > Your VPC > Routes > Edit routes >                                        #cara 2 
+
+   Edit routes         : Destinations = 10.0.0.0/16, Target = local, Propagated = No 
+                         Destinations = 0.0.0.0, Target = igw-050e... (my-igw), Propagated = No 
+
+6. Enable IPv4 on Subnet 
+   VPC > Virtual Private Cloud > Subnets > Your subnet > Actions > Modify auto-assign IP settings >
+
+   Auto-assign IPv4 
+   Enable auto-assign public IPv4 address = True 
+   Auto-assign customer-owned IPv4 address = False 
+
+7. Launch VM 
+
+8. Create Security Group 
+   EC2 > Instances > Network & Security > Security Groups > Create security group > 
+
+   EC2 > Instances > Network & Security > Security Groups > Your security group > Edit inbound rules >
+
+   Inbound rules       : Type = SSH, Protocol = TCP, Port range = 22, Source = Custom, 10.0.0.0/16                             #Controls what traffic is allowed to enter the instance
+                         Type = SSH, Protocol = TCP, Port range = 22, Source = Custom, 172.17.180.0/23                   
+                         Type = Custom TCP, Protocol = TCP, Port range = 80, Source = Anywhere-IPv4, 0.0.0.0/0
+                         Type = PostgreSQL, Protocol = TCP, Port range = 5432, Source = Custom, 104.194.51.113/32
+                         Type = Redshift, Protocol = TCP, Port range = 5439, Source = Custom, 104.194.51.113/32
+
+   Outbound rules      : Type = All traffic, Protocol = All, Port range = All, Source = Custom, 0.0.0.0/0                      #Controls what traffic is allowed to enter the instance
+
+9. Create NACL 
+   VPC > Security > Network ACLs > Create network ACL > 
+
+   VPC > Security > Network ACLs > Your network ACL > Inbound rules > 
+
+   Edit inbound rules  : Rule number = 100, Type = All traffic, Protocol = All, Port range = All, Source = 0.0.0.0/0, Allow/Deny = Allow 
+                         Rule number = 150, Type = All traffic, Protocol = All, Port range = All, Source = 104.194.51.113/0, Allow/Deny = Deny
+                         Rule number = 100, Type = All traffic, Protocol = All, Port range = All, Source = 0.0.0.0/0, Allow/Deny = Allow

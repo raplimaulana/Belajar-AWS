@@ -1,0 +1,40 @@
+### AWS CLOUDWATCH ###
+
+• CloudWatch Alarm 
+  Monitor a CloudWatch Metric based on defined threshold.
+
+• CloudWatch Logs 
+  - Log Streams 
+    A log stream represents a sequence of event from application or instance being monitored.
+
+  - Log Events 
+    Represent a single event in log file.
+    Log events can be seen within a Log Stream.
+
+  - Log Insight 
+    Enable you to interactively search and analyze your CloudWatch log data.
+    More robust filtering filtering then using simple filter events in Log Stream.
+    Less burdensome then having to export logs to S3 and analyze them via Athena.
+
+    Log Insight support all types of logs.
+    Log Insight commonly used via console to do ad-hoc query against log groups.
+    Cloudwatch has it's own query language called CloudWatch Logs Insight Query Syntax.
+
+    *a single request can query up to 20 log groups 
+     queries time out after 15 minutes, if they have not completed 
+     query result are available for 7 days 
+
+• CloudWatch Metrics 
+  Represent a time-ordered set of data points.
+  It's a variable that is monitored over time.
+
+  CloudWatch come with many predefined metrics that are generally name spaced by AWS service:
+  - CPUUtilization 
+  - DiskReadOps 
+  - DiskWriteOps 
+  - DiskReadBytes 
+  - DiskWriteBytes 
+  - NetworkIn
+  - NetworkOut
+  - NetworkPacketsIn
+  - NetworkPacketsOut

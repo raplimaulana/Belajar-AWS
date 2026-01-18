@@ -1,0 +1,10 @@
+### NOSQL DATABASE SERVICES ###
+
+• DynamoDB 
+  Serverless NoSQL key-value / wide-column database.
+
+• DocumentDB 
+  NoSQL document database that is "MongoDB compatible".
+
+• Amazon Keyspaces 
+  Fully managed Apache Cassandra database.

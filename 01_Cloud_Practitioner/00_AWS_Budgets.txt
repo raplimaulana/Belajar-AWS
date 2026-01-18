@@ -1,0 +1,16 @@
+### AWS BUDGETS ###
+
+##AWS Budgets 
+AWS Budgets > Create a budget > Cost budget > 
+
+Period                     : Monthly 
+Budget effective date      : Recurring budget 
+Start month                : Nov 2025 
+Choose how to budget       : Fixed
+Enter your budgeted amount : 100.00
+Budget name                : SimpleBudget
+Configure alerts           : Add on alert threshold 
+Set alert threshold 
+Threshold                  : 80 % of budgeted amount 
+Trigger                    : Actual 
+Email recipients           : rapli.maulana@gmail.com 

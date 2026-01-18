@@ -1,0 +1,89 @@
+### S3 ###
+
+• S3 Object
+  Objects contain your data.
+  They are like files.
+
+  Object may consist of:
+  - Key
+    Name of object.
+
+  - Value
+    Data itself made up of sequence of bytes.
+
+  - Version ID 
+    Version of object (when versioning enable).
+
+  - Metadata 
+    Additional information attached to object.
+
+• S3 Bucket 
+  Bucket hold objects.
+  Bucket can also have folder which in turn hold objects.
+  S3 is a universal namespace, so bucket names mus be unique.
+  You can store an individual object from 0 Bytes to 5 Terabytes in size.
+
+##S3 Storage Classes
+AWS offer a range of S3 storage classes that trade retrieval time, accessibility and durabiity for cheaper storage.
+• S3 Standard (default)
+  Replicated across at least 3 AZ.
+  99.99% availability, 11 9's durability.
+
+• S3 Intelegent Tiering 
+  Use ML to analyze object usage and determine appropriate storage class.
+  Data is moved to most cos-effective access tier without any performance impact or addedd overhead.
+
+• S3 Standard-IA (Infrequent Access)
+  Cheaper if you access filess less than once a month.
+  Additional retrieval fee is applied.
+  50% less than standard but reducee availability.
+
+• S3 One-Zone-IA 
+  Object only exist in 1 AZ.
+  Availability is 99.5% but cheaper than S3 standard by 20% less reduce durability (data could get destroyed).
+  A retrieval fee is applied.
+
+• S3 Glacier 
+  For long-term cold storage.
+  Retrieval of data can take minutes to hour, but off is very cheap storage.
+
+• S3 Glacier Deep Archive
+  The lowest cost storage class.
+  Data retrieval time is 12 hours.
+
+*S3 Outpost has its own storage class 
+
+##Create S3 
+1. Create Bucket 
+   S3 > Bucket > Create bucket >
+
+   Bucket name            : my-bucket-157802551079389
+   AWS Region             : US East (N. Virginia) us-east-1
+   Bloc Public Access settings for this bucket : Block all public access 
+   Bucket Versioning      : Disable 
+   Server-side encryption : Enable 
+   Encryption key type    : Amazon S3 key (SSE-S3)
+   Advanced settings 
+   Object Lock            : Disable 
+
+2. Upload File 
+   S3 > Bucket > My bucket > Objects > Upload > Add files >
+
+   Permissions 
+   Access control list (ACL) : Choose from predefined ACLs 
+   Predefined ACL            : Private (recommended)
+   Properties 
+   Storage class             : Standard 
+   Server-side encryption    : Do not specify an encryption key 
+
+3. Create Lifecycle rule 
+   S3 > Bucket > My bucket > Management > Create lifecycle rule >
+
+   Lifecycle rule name              : Movethistodeepstorage 
+   Choose a rule scope              : Limit the scope of this rule using one or more filters
+   Filter type 
+   Prefix                           : data.jpg 
+   Lifecycle rule actions           : Move current versions of onjects between storage classes 
+   Transition current version of objects between storage classes 
+   Choose storage class transitions : Glacier 
+   Day after object creation        : 30 

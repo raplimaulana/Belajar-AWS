@@ -1,0 +1,20 @@
+### AWS SHIELD ###
+
+AWS Shield is a managed DDoS protection service that safeguard application running on AWS.
+It will protect you against layer 3 network, layer 4 transport and layer 7 application attack.
+
+AWS Shield tier:
+• Shield Standard (Free)
+  - Protect against most common DDoS attacks
+  - Access to tools and best practices to build a DDoS resilient architecture 
+  - Automatically available on all AWS services 
+
+• Shield Advanced (3.000 USD / Year)
+  - Additional protection against larger and more sophisticated attacks 
+  - Available on Amazon Route 53, Amazon CloudFront, Elastic Load Balancing, AWS Global Accelerator and Elastic IP 
+  - Visibility and reporting on layer 3, layer 4 and layer 7 
+  - Access to team and support (with business or enterprise support)
+  - DDoS cost protection 
+  - Comes with SLA 
+
+*both plans integrate with AWS Web Application Firewall (WAF) to give you layer 7 protection 

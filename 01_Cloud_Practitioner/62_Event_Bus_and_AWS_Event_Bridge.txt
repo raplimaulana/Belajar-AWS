@@ -1,0 +1,8 @@
+### EVENT BUS AND AWS EVENT BRIDGE ###
+
+What is event bus?
+Event bus receive event from a source and route event to target based on rule.
+
+AWS EventBridge is a serverless event bus service that is used for application integration by streaming real-time data to your applications.
+
+*AWS EventBridge was formerly called Amazon CloudWatch events 

@@ -1,0 +1,23 @@
+### AWS API ###
+
+• AWS Management Console 
+  Web based unified console for build, manage and monitor everything from simple web app to complex cloud deployments.
+
+• AWS CLI 
+  AWS Command Line Interface (CLI) allow user to progammatically interact with AWS API via entering single or multi-line commands into shell or terminal.
+  AWS CLI is python executable program, you need to install python befor install AWS CLI in your computer.
+
+  Example command:
+  - aws s3 ls 
+  - aws s3 cp s3://my-bucket-0252272762922235/hello.txt hello.txt
+
+• AWS SDK 
+  Software Development Kit (SDK) is a collection of software development tools in one installable package.
+  You can use AWS SDK to progammatically create, modify, delete or interact with AWS resources using progamming language like java, ruby, go, etc.
+
+• AWS CloudShell 
+  AWS CloudShell is a browser-based shell built into AWS Managament Console.
+
+• AWS Tools for PowerShell 
+  The AWS Tools for PowerShell let developers and administrators manage their AWS services and resources in the PowerShell scripting environment. 
+ 

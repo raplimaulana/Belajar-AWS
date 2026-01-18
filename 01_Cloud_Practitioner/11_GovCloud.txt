@@ -1,0 +1,4 @@
+### GOVCLOUD ###
+
+AWS has special region for US regulation called GovCloud.
+GovCloud will offer an isolated region to run FedRAMP workloads.

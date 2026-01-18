@@ -1,0 +1,20 @@
+### AWS LOCAL ZONES ###
+
+AWS Local Zones are datacenters located very close to a densely populated area to provide single-digit milisecond low latency performance (e.g. 7 ms) for that area.
+
+Los Angeles, California was the first Local Zones to be deployed.
+It is a logical extension of US-West region.
+The identifier looks like 'us-west-2-lax-1a'.
+
+Purpose of Local Zone is support highly-demanding applications sensitive to latencies such as:
+- Media & Entertainment 
+- Electronic design automation 
+- Ad-tech 
+- Machine learning 
+
+Only spesific AWS services have been made available for Local Zones:
+- EC2 instance type T3, C5, R5, R5d, I3en, G4
+- EBS (io1 and gp2)
+- Amazon FSx 
+- Application Load Balancer 
+- Amazon VPC

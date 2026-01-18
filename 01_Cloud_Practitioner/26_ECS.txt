@@ -1,0 +1,49 @@
+### ECS ###
+
+Elastic Container Service (ECS) is container orchestration service that support Docker containers.
+
+##Create ECS
+1. Create ECS 
+   Elastic Container Service > Create cluster > 
+
+   Select cluster template     : EC2 Linux + Networking 
+   Cluster name                : MyECSCluster 
+   Create an empty cluster     : false 
+   Provisioning Model          : On-Demand Instance 
+   EC2 instance type           : t2.micro
+   Number of instances         : 1 
+   EC2 AMI ID                  : Amazon Linux 2 AMI 
+   Root EBS Volume Size (GiB)  : 30
+   Key pair                    : None - unable to SSH 
+   VPC                         : vpc-bd9bdcc7 
+   Subnets                     : subnet-b055649e (172.31.80.0/20) - us-east-1a
+                                 subnet-30aa507d (172.31.16.0/20) - us-east-1b 
+   Auto assign public IP       : Use subnet setting 
+   Security group              : Create a new security group 
+   CIDR block                  : 0.0.0.0/0 
+   Port range                  : 80 tcp
+   Container instance IAM role : Create new role
+
+2. Create Task Definition
+   Elastic Container Service > Task Definitions > Create new Task Definition > 
+
+   Select launch type compatibility : EC2
+   Task definition name             : MyECSTaskDelFile 
+   Requires compatibillities        : EC2 
+   Task role                        : false 
+   Network mode                     : false 
+   Task memory (MiB)                : 500 
+   Task CPU (unit)                  : 512
+   Container definitions            : Add container >
+                                      Container name : MyContainer 
+                                      Image          : docker.io/_/hello-world  
+
+3. Deploy Container 
+   Elastic Container Service > Cluster > Choose your cluster (MyECSCluster) > Deploy > 
+
+   Existing cluster   : MyECSCluster
+   Application type   : Task 
+   Specify definition : false 
+   Family             : MyECSTaskDelFile 
+   Revision           : 1 
+   Desired tasks      : 1

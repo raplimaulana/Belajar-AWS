@@ -1,0 +1,22 @@
+### AWS ABUSE ###
+
+AWS Trust & Safety is a team that specifially deals with abuses occuring on AWS platform.
+AWS Abuse is part of AWS Trust & Safety.
+AWS Abuse is a specific function used to report malicious or abusive activity hosted on AWS.
+
+AWS Support does not deal with abuse ticket.
+You need contact abuse@amazonaws.com or fill out report Amazon AWS Abuse form.
+
+What AWS Abuse handles:
+- Spam or phishing emails
+- DDoS attacks
+- Port scanning
+- Malware hosting
+- Hacking attempts
+- Copyright infringement (DMCA)
+
+* AWS Abuse          = report malicious activity
+  AWS Trust & Safety = policy enforcement / platform trust
+
+##Create AWS Abuse Report 
+https://support.aws.amazon.com/#/contacts/report-abuse > Sign in and submit AWS support request > 

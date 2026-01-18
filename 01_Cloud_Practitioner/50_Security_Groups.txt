@@ -1,0 +1,14 @@
+### SECURITY GROUPS ###
+
+##Create Security Group 
+EC2 > Instances > Network & Security > Security Groups > Create security group > 
+
+EC2 > Instances > Network & Security > Security Groups > Your security group > Edit inbound rules >
+
+Inbound rules       : Type = SSH, Protocol = TCP, Port range = 22, Source = Custom, 10.0.0.0/16                             #Controls what traffic is allowed to enter the instance
+                      Type = SSH, Protocol = TCP, Port range = 22, Source = Custom, 172.17.180.0/23                   
+                      Type = Custom TCP, Protocol = TCP, Port range = 80, Source = Anywhere-IPv4, 0.0.0.0/0
+                      Type = PostgreSQL, Protocol = TCP, Port range = 5432, Source = Custom, 104.194.51.113/32
+                      Type = Redshift, Protocol = TCP, Port range = 5439, Source = Custom, 104.194.51.113/32
+
+Outbound rules      : Type = All traffic, Protocol = All, Port range = All, Source = Custom, 0.0.0.0/0                      #Controls what traffic is allowed to enter the instance

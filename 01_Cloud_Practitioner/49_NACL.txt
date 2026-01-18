@@ -1,0 +1,10 @@
+### NACL ###
+
+##Create NACL 
+VPC > Security > Network ACLs > Create network ACL > 
+
+VPC > Security > Network ACLs > Your network ACL > Inbound rules > 
+
+Edit inbound rules  : Rule number = 100, Type = All traffic, Protocol = All, Port range = All, Source = 0.0.0.0/0, Allow/Deny = Allow 
+                        Rule number = 150, Type = All traffic, Protocol = All, Port range = All, Source = 104.194.51.113/0, Allow/Deny = Deny
+                        Rule number = 100, Type = All traffic, Protocol = All, Port range = All, Source = 0.0.0.0/0, Allow/Deny = Allow

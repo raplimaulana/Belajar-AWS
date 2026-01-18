@@ -1,0 +1,18 @@
+### AWS PARTNER NERTWORK ###
+
+AWS Partner Network (APN) is a global partner program for AWS.
+Joining APN will open your organization up to business oppoprtunities andd allows exclusive trainings and marketing events.
+
+A partner belongs to spesific tier: Select, Advanced or Premier.
+Different tier have different annual fee commitment and different knowledge requirements like AWS certification and AWS APN-Exclusive certification.
+You can get back AWS Credits also.
+You can have unique speaking oppoprtunities in offcial AWS Marketing channels e.g. blog, webminar.
+Being part of APN is a requirement to be a sponsor with a vendor booth at AWS events.
+
+When joining APN you can either be a:
+- Consulting Partner 
+  You help companies utilize AWS.
+
+- Technology Partner 
+  You build technology ontop of AWS as a service offering.
+

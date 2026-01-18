@@ -1,0 +1,11 @@
+### AWS COST AND USAGE REPORTS ###
+
+AWS Cost and Usage Reports generate a detailed spreadsheet, enabling you to better analyze and understand your AWS costs.
+Choose granualarity of your data by selecting hourly, daily or monthly.
+The report will contain Cost Allocation Tags.
+
+AWS Cost and Usage Reports data is stored in CSV (GZIP) or parquet format in your selected S3 bucket.
+You can use Athena to turn report into queryable database and use QuickSight to visualize your billing data as graphs.
+
+##Cost Allocation Tags 
+Cost Allocation Tags are optional metadata that can be attached to AWS resources, so when you generate out a cost and usage report, you can use that data to better analyze your data.

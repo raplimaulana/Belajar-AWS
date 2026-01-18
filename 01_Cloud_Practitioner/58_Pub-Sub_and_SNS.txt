@@ -1,0 +1,12 @@
+### PUB-SUB AND SNS ###
+
+What is pub-sub?
+Publish-subsribe pattern commonly implemented in messaging system.
+In a pub-sub system, sender of message (publisher) do not send their message directly to receiver.
+They instead send their message to an event bus (broker).
+The event bus categorizes their message into group, then receiver (subscriber) subscribe to these group.
+
+*subscriber do not pull for messages, because message are automatically and immediately pushed to subscriber
+
+Simple Notification Service (SNS) is fully managed pub-sub messaging service that enable you to decouple microservices, distributed system and serverless application.
+ 

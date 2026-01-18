@@ -1,0 +1,36 @@
+### DYNAMODB ###
+
+##Create DynamoDB 
+1. Create Table 
+   DynamoDB > Tables > Create table > 
+
+   Table name                  : MyDynamoDBTable 
+   Partition key               : Email (String)
+   Sort key                    : CreatedAt (String)
+   Settings                    : Customize settings 
+   Capacity calculator 
+   Read/write capacity setting : Provisioned
+   Read capacity               : On 
+   Minimum capacity units      : 1
+   Maximum capacity units      : 1
+   Target utilization (%)      : 70
+   Write capacity              : On 
+   Minimum capacity units      : 1
+   Maximum capacity units      : 1
+   Target utilization (%)      : 70
+   Encryption key management   : Owned by Amazon DynamoDB
+
+2. Create Items 
+   DynamoDB > Tables > My DynamoDB > Overview > View items > Create item > 
+
+   Attributes 
+   Attribute name   : value
+   Email            : rapli.maulana@gmail.com 
+   CreatedAt        : 2025-05-05 
+   Today            : True 
+   Food             : Banana, Pizza
+
+3. Check Value Items 
+   DynamoDB > PartiQL editor > 
+
+   SELECT Email FROM MyDynamoDBTable

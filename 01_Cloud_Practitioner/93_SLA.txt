@@ -1,0 +1,13 @@
+### SLA ###
+
+What is a Service Level Agreement (SLA)?
+SLA is a formal commitment about expected level of service between customer and provider.
+When a service level is not meet and if customer meets it's obligation under the SLA, customer will eligible to receive compensation like financial or service credits.
+
+What is a Service Level Indicator (SLI)?
+A SLI metric could be uptime, performance, availability, throughput, latency, error rate, durability and correctness.
+
+What is Service Level Objective (SLO)?
+Objective that provider has agreed to meet.
+SLO are represented as a specific target percentage over a period of time.
+e.g: Availability SLA of 99.99% in a period of time.

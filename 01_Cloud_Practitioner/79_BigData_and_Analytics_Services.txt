@@ -1,0 +1,71 @@
+### BIG DATA AND ANALYTICS SERVICES ###
+
+What is BigData?
+A term used to describe massive volumes of structured / unstructured data that is so large it is difficult to move and process using traditional database and software techniques.
+
+• Amazon Athena 
+  Serverless interactive query service.
+  It can take a bunch of CSV or JSON files in a S3 bucket and load them into temporary SQL tables so you can run SQL queries.
+  When you want to query CSV or JSON files.
+
+• Amazon CloudSearch 
+  Fully managed full-text search service.
+  When you want add search to your website.
+
+• Amazon Elasticsearch Service (ES)
+  Managed Elasticsearch cluster.
+  Elasticsearch is open source full-text search engine.
+  It is more robust than CloudSearch but requires more server and operational maintenance.
+
+• Amazon Elastic MapReduce (EMR)
+  For data processing and analysis.
+  It can be used for creating reports just like Redshift, but is more suited when you need to transform unstructured data into structured data on the fly.
+
+• Kinesis Data Streams 
+  Real-time streaming data service.
+  Create producer which send data to a stream.
+  Multiple consumer can consume data within a stream.
+  Use for real-time analytics, click streams, ingesting data from a fleet of IoT devices.
+
+• Kinesis Firehose 
+  Serverless and a simpler version of data stream.
+  You pay-on-demand based on how much data is consumed through the stream and you don't worry about the underlying servers.
+
+• Amazon Kinesis Data Analytics 
+  Allow you to run queries against data that is flowing through your real-time stream so you can create reports and analysis on emerging data.
+
+• Amazon Kinesis Video Streams 
+  Allow you to analyze or apply processing on real-time streaming data.
+
+• Managed Kafka Service (MSK)
+  Fully managed Apache Kafka service.
+
+• Redshift 
+  Petabyte-size data warehouse.
+  Data warehouse are for Online Analytical Processing (OLAP).
+  Data warehouse can be expensive because they are keeping data 'hot', meaning that we cun run a very complex query and a large amount of data and get that data back very fast.
+  When you want to quickly generate analytics or reports from a large amount of data.
+
+• Amazon QuickSight 
+  Business Intelligence (BI) dashboard.
+  You can use it to create business dashboard to power business decisions.
+  It requires little to no progamming knowledge, connect and ingest to many different type of databases.
+
+• AWS Data Pipeline 
+  Automate movement of data.
+  You can reliably move data between compute and storage services.
+
+• AWS Glue 
+  Extract, Transform and Load (ETL) service.
+  Moving data from one location to another where you need to perform transformations before the final destination.
+  Similiar to Database Migration Service (DMS) but more rebust.
+
+• AWS Lake Formation 
+  Centralized, curated and secure repository that stores all your data.
+  A data lake is a storage repository that hold a vast amount of raw data in it's native format until it is needed.
+
+• AWS Data Exchange 
+  Catalogue of third-party datasets.
+  You can download for free subscribe or purchased datasets.
+  e.g: COVID-19 Foot Trafic data, IMDB TV and Movie data, Historical Weather Data.
+

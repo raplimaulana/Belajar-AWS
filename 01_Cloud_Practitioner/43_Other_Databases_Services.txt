@@ -1,0 +1,30 @@
+### OTHER DATABASE SERVICES ###
+
+• Redshift 
+  Petabyte-size data warehouse.
+  Data warehouse are for Online Analytical Processing (OLAP).
+  Data warehouse can be expensive because they are keeping data "hot", meaning that we can run a very complex query and a large amount of data and get that data very fast.
+  When you want to quickly analytics or report from a large amount of data.
+
+• ElastiCache
+  Managed database in-memory and caching open-source database Redis or Memcached.
+  When you need to improve performance of application by adding a caching layer in-front of web-server or database.
+
+• Neptune 
+  Managed graph database.
+  Data is represented as interconnected nodes.
+  When you need to understand connection between data e.g. mapping fraud rings or social media relationship.
+
+• Amazon Timestream 
+  Fully managed time series database.
+  Think of device that send lots of data that are time-sensitive such as IoT devices.
+  When you need to measure how things change over time.
+
+• Amazon Quantum Ledger Database 
+  Fully managed ledger database that provide transparent, immutable and cyrptographically variable transaction logs.
+  When you need to record history of financial activities that can be trusted.
+
+• Database Migration Service (DMS)
+  - On-premise database to AWS
+  - From two database in different or same AWS accounts using different SQL engines
+  - From an SQL to NoSQL database  

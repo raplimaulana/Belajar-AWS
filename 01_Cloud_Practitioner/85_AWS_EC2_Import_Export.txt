@@ -1,0 +1,15 @@
+### AWS EC2 IMPORT/EXPORT ##
+
+AWS EC2 Import/Export allow user to import VM images into EC2.
+
+AWS has import instructions for:
+- VMWare 
+- Citrix 
+- Microsoft Hyper-V 
+- Indows VHD from Azure 
+- Linux VHD from Azure 
+
+##Create AMI from VM Images On-premise
+Prepare your virtual images for upload > Upload to S3 > Use AWS CLI to import your image to AMI >
+
+aws ec2 import-image --disk-containers Format=ova,UserBucket={S3Bucket=my-vm,S3Key=vm.ova}

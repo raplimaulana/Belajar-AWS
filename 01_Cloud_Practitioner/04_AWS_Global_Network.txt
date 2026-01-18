@@ -1,0 +1,8 @@
+### AWS GLOBAL NETWORK ###
+
+AWS Global Network represent interconnections between AWS Global infrastructure.
+Commonly referred to as "the backbone of AWS".
+Think of it as private expressway, where things can move very fast between datacenters.
+
+Edge Locations can act as on and off ramps to AWS Global Network.
+e.g: AWS S3 Tranfer Acceleration and AWS Global Accelerator use Edge Locations as an on-ramp to quickly reach AWS resources in other regions by traversing fast AWS Global Network, Amazon CloudFront (CDN) use edges location to provide edge storage and compute near end user.

@@ -1,0 +1,35 @@
+### AWS ELASTIC BEANSTALK ###
+
+What is Platform as a Service (PaaS)?
+PaaS allows customers to develop, run and manage applications without complexity of building and maintaining the infrastructure, typically associated with developing and launching an app.
+
+Elastic Beanstalk is a PaaS for deploying web-applications with little-to-no knowledge of the underlying infrastucture, so you can focus on application code.
+
+Elastic Beanstalk is powered by a CloudFormation template setup for you:
+- Elastic Load Balancer 
+- Autoscalling Groups 
+- RDS Database 
+- EC2 instance preconfigured (or custom) platforms 
+- Monitoring (CloudWatch, SNS)
+- In-Place and Blue/Green deployment methodologies 
+- Security (rotate password)
+- Can run Dockerized environments
+
+*Elastic Beanstalk not recommended for Production applications 
+
+##Create Elastic Beanstalk 
+Elastic Beanstalk > Environments > Create a new environment > 
+
+Select environment tier : Web server environment 
+Application name        : MyApp 
+Environment information 
+Environment name        : MyApp-env 
+Domain                  : myenv-891234671.us-east-1.elasticbeanstalk.com 
+Platform                : Managed platform 
+Platform                : Ruby 
+Platform branch         : Ruby 2.7 running on 64bit Amazon Linux 2 
+Platform version        : 3.3.7 (Recommended)
+Application code        : Sample application 
+Configure more options 
+Preset 
+Configure presets       : Single instances (Free Tier eligible)

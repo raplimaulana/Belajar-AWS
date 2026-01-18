@@ -1,0 +1,17 @@
+### ACCESS KEYS ###
+
+Access Keys is a key and secret required to have progammatic access to AWS resources when interacting with AWS API outside AWS management console.
+An Access Key is commonly referred to as AWS credentials.
+A user must be granted access to use Access Keys.
+Access Keys are store in ~/.aws/credentials and follow TOML file format.
+
+Example Access Keys:
+
+-------------------------------------
+| Access key ID | Secret access key |
+|---------------|-------------------|
+| AJIGE.......  | jqguGDIaj.....    |
+-------------------------------------
+
+##Create Access Keys
+IAM > Users > Chose User > Security Credentials > Access Keys > Create access key 

@@ -1,0 +1,125 @@
+### ML AND AI SERVICES ###
+
+Artificial Intelligence (AI) = machine that perform jobs that mimic human behaviour.
+Machine Learning (ML)        = machine that get better at a task without explicit progamming.
+Deep Lerning (DL)            = machine that have artificial neural network inspired by human brain to solve complex problem.
+GenAI                        = generative AI is a specialized subset of AI that generate out content like image, video, text and audio.
+
+##AI vs ML
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+|               |                                    AI                                           |                                   ML                                   |
+|---------------|---------------------------------------------------------------------------------|------------------------------------------------------------------------|                                                                     |
+| Functionality | AI focus on understanding and decision-making                                   | ML learn from data to make prediction or decision                      |
+|---------------|---------------------------------------------------------------------------------|------------------------------------------------------------------------| 
+| Data Handling | AI analyze and make decision based on existing data                             | ML use data to train model and make prediction                         |
+|---------------|---------------------------------------------------------------------------------|------------------------------------------------------------------------| 
+| Application   | Spans across various sector.                                                    | Used in recomendation system, fraud detection and predictive analytics |
+|               | Including data analysis, automation, natural language processing and healthcare |                                                                        |
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+• Amazon SageMaker 
+  Fully managed service to build, train and deploy machine learning model at scale.
+  - Apache MXNet on AWS 
+    Open source deep learning network.
+
+  - TensorFlow on AWS 
+    Open source machine intelligence library.
+
+  - PyTorch on AWS 
+    Open source machine learning framework.
+
+• Amazon SageMaker Ground Truth 
+  Data labeling service.
+  Have human label a dataset that will be used to train machine learning models.
+
+• Amazon Augmented AI 
+  Human intervention review service.
+  When SageMaker use machine learning to make a prediction is not confident it has the right answer queue up the prediction for human review.
+
+• Amazon CodeGuru 
+  Machine learning code analysis service.
+  CodeGuru performs code-review and will suggest changes to improve the quality code.
+  It can show visual code profile (show internal of your code) to pinpoint performance.
+
+• Amazon Lex 
+  Conversion interface service.
+  With Lex you can build voice and chatbot.
+
+• Amazon Personalize 
+  Real-time recommendation service.
+  Same technology used to make product recommendation to customer shopping on Amazon platform.
+
+• Amazon Polly 
+  Text-to-speech service.
+  Upload your text and an audio file spoken by synthesized voice is generated.
+
+• Amazon Rekognition 
+  Image and video recognition service.
+  Analyze image and video to detect and label object, people, etc.
+
+• Amazon Transcribe 
+  Speech-to-text service.
+  Upload your audio file and it is converted.
+
+• Amazon Textract
+  Extract text from scanned documents service.
+  When you have paper forms and you want to digitally extract the data.
+
+• Amazon Translate 
+  Neural machine learing translation service.
+  Use deep learning models to deliver more accurate and natural sounding translations.
+
+• Amazon Comprehend 
+  Natural Language Processor (NLP) service.
+  Find relationship between text to produce insight.
+  Looks at data such as customer email, support ticket, social media and make prediction.
+
+• Amazon Forecast 
+  Time-series forecasting service.
+  Forecast business outcomes such as product demand, resource needs or financial performance.
+
+• AWS Deep Learning AMIs 
+  Amazon EC2 instances pre-installed with popular deep learning frameworks and interfaces such as TensorFlow, PyTorch, Apache MXNet, Chainer, Horovod and Keras.
+
+• AWS Deep Learning Containers 
+  Docker images instances pre-install with popular deep learning frameworks and interfaces such as TensorFlow, PyTorch and Apache MXNet.
+
+• AWS DeepComposer 
+  Machine learning enabled musical keyboard.
+
+• AWS DeepLens 
+  Video-camera that use deep learning.
+
+• AWS DeepRacer 
+  Toy race car that can be powered with machine learning to perform autonomous diving.
+
+• Amazon Elastic Inference 
+  Allows you to attach low-cost GPU powered acceleration to EC2 instances to reduce cost of running deep learning, inference by up to 75%.
+
+• Amazon Fraud Detector 
+  Fully managed fraud detection service.
+  Identify potentially fraudulent online activities such as online payment fraud an the creation of fake accounts.
+
+• Amazon Kendra
+  Enterprise machine learning search engine service.
+  Use natural language to suggest answer to question instead of just simple keyword matching.
+
+• Amazon Bedrock 
+  A LLM cloud service offering to generate text and image responses (think like ChatGPT).
+
+• Amazon CodeWhisper
+  AI code generator that will predict code to meet your usecases (think like Github Copilot).
+
+• Amazon DevOps Guru 
+  Use machine learning to analyze your operational data and application metrics and events to detect operational abnormalities.
+
+• Amazon Lookout 
+  Use machine learning models for quality control and performed automated inspections.
+
+• Amazon Monitron 
+  Use machine learning models to predict unplanned equipment downtime.
+  Monitor has an IoT sensor that captures vibrations and sensor data.
+
+• AWS Neuron 
+  An SDK to run deep learning workloads on AWS Inferentia and AWS Trainium based instance.
+

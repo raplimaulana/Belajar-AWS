@@ -1,0 +1,7 @@
+### CONSOLIDATE BILLING ###
+
+Consolidate Billing is a feature of AWS Organization that allows you to pay for multiple AWS accounts with one bill.
+For biling AWS treats all account in a organization as if they were one account.
+You can designate one master account that pays charge of all other member account.
+Use Cost Explorer to visualize usage for consolidated billing.
+You can combine usage across all accounts in organization to share volume pricing discount.

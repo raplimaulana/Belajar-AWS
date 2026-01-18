@@ -1,0 +1,14 @@
+### AMAZON QUICKSIGHT ###
+
+Amazon QuickSight is a Business Intelligence (BI) Dashboard that allows you to ingest data from various AWS storage or database services to quickly visualize business data with minimal progamming or data formula knowledge.
+Amazon QuickSight use SPICE (super-fast, parallel, in-memory, calculation engine) to achieve blazing fast performance at scale.
+
+##Create Amazon QuickSight 
+QuickSight > Sign up account for Quicksight >
+
+Edition                    : Enterprise
+Authentication method      : Use IAM federated identities &  QuickSight-managed users 
+Select a region            : US East (N. Virginia)
+QuickSight account         : MyQuickSightAccount 
+Notification email address : rapli.maulana@gmail.com
+Allow access and autodiscovery for these resources : Amazon Redshift, Amazon RDS, IAM, Amazon Athena 

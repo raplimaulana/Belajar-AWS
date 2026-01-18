@@ -1,0 +1,44 @@
+### AWS CLOUDFORMATION ###
+
+AWS CloudFormation allow you to write Infrastructure as Code (IaC) as either a JSON or YAML file.
+CloudFormation is simple but it can lead to large files or is limited in some regard to creating dynamic or repeatable infrastructure compared to CDK.
+Since AWS Cloud Development Kit generates out CloudFormation it's still important to be able to read and understand CloudFormation in order to debug IaC stacks.
+
+##Create CloudFormation 1 
+nano template.yaml
+
+AWSTemplateFormatVersion: '2010-09-09'
+Resources: 
+HelloBucket:
+  type: AWS::S3::Bucket 
+Outputs:
+  HelloBucketDomain:
+    Description: The domain of the bucket 
+    Value: !Ref HelloBucket.DomainName 
+
+aws cloudformation create-stack --stack-name MyNewStack --template-body file://template.yaml 
+
+##Create CloudFormation 2
+1. Create template
+   CloudFormation > Create stack > 
+   Prepare template : create template in Designer > Create template in Designer 
+
+   #copy this template 
+   AWSTemplateFormatVersion: '2010-09-09'
+   Resources: 
+    HelloBucket:
+      type: AWS::S3::Bucket 
+   Outputs:
+    HelloBucketDomain:
+      Description: The domain of the bucket 
+      Value: !Ref HelloBucket.DomainName 
+
+   Save templates > Amazon S3 bucket > Save > Copy template location (https://s3-external-1.amazonaws.com/cf-templates-s13....) 
+
+2. Create CloudFormation using template
+   CloudFormation > Create stack > 
+   Prepare template            : Template is ready 
+   Template source             : Amazon S3 URL 
+   Amazon S3 URL               : https://s3-external-1.amazonaws.com/cf-templates-s13....
+   Stack name                  : MyNewStack 
+   Stack failure options       : Rol back all stack resources

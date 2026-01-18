@@ -1,0 +1,26 @@
+### ARN ###
+
+Amazon Resource Name (ARN) is a uniquely identify AWS resources.
+ARN are required to specify a resource unambiguously across all of AWS.
+
+ARN has following format variation:
+- arn:partition:service:region:account-id:resource-id
+- arn:partition:service:region:account-id:resource-type:resource-id 
+- arn:partition:service:region:account-id:resource-type/resource-id
+
+*partition     = aws, aws-cn, aws-us-gov 
+ service       = ec2, s3, iam 
+ region        = us-east-1, ca-central-1 
+ account-id    = 453058157018, 819985218168
+ resource-type = user, instance, loadbalancer 
+ resource-id   = rapli, i-17801801481
+
+ arn:aws:elasticloadbalancing:us-east-1:453058157018:loadbalancer/app/my-web-server-alb/31e861d141cd8
+
+Resource ARN can include a path.
+Path can include a wildcard character, namely an asterisk (*).
+- IAM policy ARN path 
+  arn:aws:iam::453058157018:user/Development/product1234/*
+
+- S3 ARN path 
+  arn:aws:s3:::my_corporat_bucket/Development/*

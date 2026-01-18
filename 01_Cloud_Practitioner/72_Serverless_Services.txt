@@ -1,0 +1,35 @@
+### SERVERLESS SERVICES ###
+
+What is serverless?
+Serverless is when the underlying server, infrastructure and OS is taken care by Cloud Service Provider (CSP).
+Serverless is generally by default highly available, scalable and cost-effective.
+You pay for what you use.
+
+• DynamoDB 
+  Serverless NoSQL key/value and document database.
+  It is designed to scale billions of records with guaranteed consistent data return in at least a second.
+  You don't have to worry about managing shards.
+
+• S3 
+  Serverless object storage.
+  You can upload very large and unlimitied amount of files.
+  You don't have to worry about the underlying file system or upgrading disk size.
+
+• ECS Fargate 
+  Serverless orchestration container service.
+  Is it same as ECS expert you pay-on-demand per running container (in ECS you have to keep a EC2 server running even if you have no container running), AWS manage the underlying server so you don't have to scale or upgrade the EC2 server.
+
+• AWS Lambda 
+  Serverless functions service.
+  You can run code without provisioning or managing server.
+  You upload small piece of code, choose much memory and how long function is allowed to run before timing out.
+  You charged based on runtime of serverless function rounded to nearest 100ms.
+
+• Step Functions 
+  State machine service.
+  It coordinate multiple AWS services into serverless workflows.
+  Easily share data among Lambda, have a group of Lambda wait for each other, create logical step and also work with Fargate task.
+
+• Aurora Serverless 
+  Serverless on-demand version of Aurora.
+  When you want most of benefits of Aurora, but can trade to have cold-starts or you don't have lots of traffic demmand.

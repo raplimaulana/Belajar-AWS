@@ -1,0 +1,143 @@
+### VARIATION STUDY ###
+
+##AWS Config vs AWS AppConfig
+• AWS Config 
+  Governance tool for Compliance as Code (CaC).
+  You can create rules that will check to see if resources are configured the way you expect them to be.
+  If a resource drifts from expected configuration, you are notified or AWS Config can auto-remediate (correct) the configuration back to expected state.
+
+• AWS AppConfig 
+  Use to automate process of deploying application configuration variable changes to your web applications.
+  You can write a validator to ensure changed variable will not break your web apps.
+  You can monitor deployments and automate integrations to catch error or rollback.
+
+##SNS vs SQS 
+• Simple Notification Service (SNS)
+  Pass alongs messages.
+  Send notifications to subscriber of topics via multiple protocol e.g. HTTP, Email, SQS, SMS.
+  SNS is generally used for sending plaintext email which is triggered via other AWS services.
+  The best example of this is billing alarms.
+  Can retry sending in case of failure for HTTPS.
+  Really good for webhooks, simple internal emails and triggering lambda functions.
+
+• Simple Queue Service (SQS)
+  Queue messages.
+  Place messages into a queue.
+  Application pull queue using AWS SDK.
+  Can retain a message for up to 14 days.
+  Can send them in sequential order or in parallel.
+  Can ensure only one message is sent.
+  Can ensure messages are delivered at least once.
+  Really good for delayed task, queuing up emails.
+
+##SNS vs SES vs PinPoint vs Workmail 
+They all send email.
+
+• Simple Notification Service (SNS)
+  Practical and internal email.
+  Send notifications to subscriber of topics via multiple protocol e.g. HTTP, Email, SQS, SMS.
+  SNS is generally used for sending plaintext email which is triggered via other AWS services.
+  The best example of this is billing alarms.
+
+  Most exam questions are going to be talking about SNS because lots of services can trigger SNS for notifications.
+  You need to know what are Topics and Subscription regarding SNS.
+
+• Simple Email Service (SES)
+  Transactional email.
+  Email that should be triggered based on in-app actions e.g. signup, reset password, invoice.
+  SES is cloud based email service like SendGrid.
+  SES send HTML email, SNS cannot.
+  SES can receive inbound email.
+  SES can create email templates.
+  Custom domain name email.
+  Monitor your email reputation.
+
+• Amazon PinPoint 
+  Promotional email (email for marketing).
+  Create email campaigns.
+  Segment your contacts.
+  Create customer journey via email.
+  A/B email testing.
+
+• Amazon Workmail 
+  Email for Web Client (similiar to Gmail and Outlook).
+  Create company emails, read, write and send email from web client within AWS Management Console.
+
+##Amazon Inspector vs AWS Trusted Advisor 
+Both are security tools and perform audits.
+
+• Amazon Inspector 
+  Audit tool for security of EC2 instances.
+  Generates a report from a long list of security checks.
+
+• AWS Trusted Advisor 
+  AWS Trusted Advisor doesn't generate out a PDF report.
+  Gives you a holistic view of recommendations across multiple servcices and best practices.
+  e.g: You have open ports on these security groups, you should enable MFA on your root account.
+
+##Amazon Inspector vs AWS Artifact
+Both are artifact and inspector compile out PDF.
+
+•  Amazon Inspector
+   Audit tool for security of EC2 instances.
+   Run a script that analyze your EC2 instances, then generates a PDF report that telling you which security check passed.
+   Thinking like how do we know this EC2 is secure? Prove it?
+
+• AWS Artifact 
+  Generate a security report that based on global complience frameworks such as:
+  - Service Organization Control (SOC)
+  - Payment Card Industry (PCI)
+
+  Thinking like why should an enterprise trust AWS?
+
+##ELB vs ALB vs NLB vs GWLB vs CLB 
+Elastic Load Balancer (ELB) has 4 type load balancer:
+• Application Load Balancer 
+  Layer 7 (HTTP/S).
+  Create rules to changes routing based on information found in a HTTP/S request.
+  Can attach an AWS WAF.
+
+• Network Load Balancer (NLB)
+  Layer 3 and Layer 4 (TCP and UDP).
+  Where extreme performance is required for TCP and TLS traffic.
+  Capable of handling millions of request per second while maintaining ultra low latencies.
+  Optimized for sudden and and volatile traffic patterns while using a single static IP address per AZ.
+
+• Gateway Load Balancer (GWLB)
+  When you need to deploy a fleet of third-party virtual appliances that support GENEVE.
+
+• Classic Load Balancer (CLB)
+  Layer 3, Layer 4 and Layer 7 (TCP, UDP, HTTP/S).
+  Intended for applications that were built within EC2-Classic network.
+  Doesn't need Target Group.
+  Retire on 2022.
+ 
+##Direct Connect vs Amazon Connect vs Media Connect 
+The all have name "connect", but they are not related or similiar in functionality.
+
+• Direct Connect 
+  A dedicated fiber optics connection from your datacenter to AWS.
+  Intended for large enterprises with their own datacenter and they need an insanely fast and private connection directly to AWS.
+  If you need a secure connection, you need apply a AWS VPN connection on-top of Direct Connect.
+
+• Amazon Connect 
+  Call center as a service.
+  Get a toll free number, accept inbound and outbound calls, setup automated phone system.
+  Interactive Voice System (IVS).
+
+• Media Connect 
+  New version of Elastic Transcoder, convert video to different video types.
+  When you have 1000 videos and you need to transcode them into different video format.
+  You can apply watermarks or insert introduction video in front of every video.
+
+##Elastic Transcoder vs AWS Elemental MediaConvert
+• Elastic Transcoder 
+  The old way.
+  Elastic Transcoder was the original transcoding service.
+  Transcode video to streaming format.
+  It may have progammatic API or workflows not available in AWS Elemental MediaConvert.
+
+• AWS Elemental MediaConvert
+  The new way.
+  More robust transcoding service that can perform various operations during transcoding.
+  Transcode video to streaming format, overlay image, insert video clips, extract captions data and Robust UI.

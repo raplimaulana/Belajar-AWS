@@ -1,0 +1,63 @@
+### NETWORK LOAD BALANCER ###
+
+Network Load Balancer only provide rapli.com.
+If you want create rapli.com/path, using Application Load Balancer instead.
+
+1. Create 2 VPC 
+   - Create VPC
+   - Create Subnet 
+   - Create Internet Gateway 
+   - Attach Internet Gateway to VPC 
+   - Add Route Internet Gateway to VPC
+   - Add Subnet to Internet Gateway 
+     VPC > Virtual Private Cloud > Route tables > Your route table > Subnet associations > Subnets without explicit associations > Edit subnet associations > Choose 2 VPC create before
+
+2. Create 2 EC2 on Different VPC
+
+3. Create Target Group 
+   EC2 > Load Balancing > Target Groups > Create target groups > 
+
+   Choose a target type  : Instances 
+   Target group name     : my-tg
+   Protocol              : HTTP 
+   Port                  : 3000 
+   VPC                   : vpc-bd9bdcc7 - 172.31.0.0/16 
+   Protocol version      : HTTP1
+   Health check protocol : HTTP 
+   Health check path     : / 
+
+4. Register Target Group 
+   EC2 > Load Balancing > Target Groups > REGISTER TARGET > 
+
+   Instance ID     : i-0bbf...
+   Name            : instance1, instance2
+   Security groups : alb-security-group
+   Zone            : us-east-1a
+   Subnet ID       : subnet-b055...
+   Port            : 3000
+
+5. Create Security Group ALB
+   EC2 > Instances > Network & Security > Security Groups > Create security group > 
+
+   Inbound rules  : Type = Custom TCP, Protocol = TCP, Port range = 443, Source = Anywhere-IPv4, 0.0.0.0/0
+
+   Outbound rules : Type = All traffic, Protocol = All, Port range = All, Source = Custom, 0.0.0.0/0                         #Controls what traffic is allowed to enter the instance
+
+6. Create Network Load Balancer
+   EC2 > Load Balancing > Load Balancers > Create Load Balancer >
+
+   Load balancer type : Network Load Balancer 
+   Load balancer name : MyALB 
+   Scheme             : Internet-facing 
+   IP address type    : IPv4 
+   VPC                : vpc-bd9bdcc7 - 172.31.0.0/16 
+   Mappings 
+   ap-southeast-1a (apse1-az1)
+   Subnet             : subnet-0382...
+   ap-southeast-1b (apse1-az2)
+   Subnet             : subnet-0976...
+
+   Subnet             : us-east-1a - 172.31.80.0/20 
+   Security groups    : my-nlb-sg 
+   Listener and routing 
+   Listener HTTP:443  : Protocol = HTTPS, Port = 443, Default action = my-tg-default 

@@ -1,0 +1,21 @@
+### AWS SNOW FAMILY ###
+
+AWS Snow Family are storage and compute device used to physically move data in or out the cloud when moving data over internet or private connection it to slow, difficut or costly.
+Data is delivered to Amazon S3.
+
+• Snowcone 
+  Comes in two sizes:
+  - 8 TB of storage HDD 
+  - 14 TB of storage SSD 
+
+• Snowball Edge 
+  Comes fenerally in two type:
+  - Storage Optimized (80 TB)
+  - Compute Optimized (39.5 TB)
+
+• Snowmobile 
+  Using truck container.
+  100 PB of storage.
+
+##Request AWS Snow Family 
+AWS Snow Family > Order an AWS Snow family device 

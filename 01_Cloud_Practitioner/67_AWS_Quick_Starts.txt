@@ -1,0 +1,21 @@
+### AWS QUICK STARTS ###
+
+AWS Quick Starts is prebuilt templates by AWS and AWS partners to help deploy wide range of stacks.
+This will help reduce hundreds of manual procedure into just few steps.
+
+A Quick Start is composed of 3 parts:
+1. A refference architecture for the deployment 
+2. AWS CloudFormation templates that automate and configure the deployment 
+3. A deployment guide explaining the architecture and implementation in detail 
+
+
+##Deploy Using AWS Quick Stars 
+1. Get Template 
+   https://aws.amazon.com/solutions/ > Filter 'bot' > Launch in AWS Console > 
+
+2. Create Stack on CloudFormation 
+   ... > 
+
+   Prepare template : Template is ready 
+   Specify template : Amazon S3 URL 
+   Amazon S3 URL    : https://s3.amazonaws.com/solutions-reference/serverless-bot-framework/latest/serverless-bot-framework.template 

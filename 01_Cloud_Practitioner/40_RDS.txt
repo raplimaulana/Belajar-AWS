@@ -1,0 +1,48 @@
+### RDS ###
+
+##Create RDS 
+1. Create RDS Aurora type
+   RDS > Databases > Create database >  
+
+   Choose a database creation method : Easy create 
+   Engine type                       : Amazon Aurora 
+   Edition                           : Amazon Aurora with MySQL comatibility 
+   DB instance size                  : Dev/Test 
+   DB cluster identifier             : database-1 
+   Master username                   : admin 
+
+2. Create PostgreSQl type
+   RDS > Databases > Create database >  
+
+   Choose a database creation method        : Easy create 
+   Engine type                              : PostgreSQL 
+   Version                                  : PostgreSQL 13.3-R1
+   DB instance size                         : Dev/Test 
+   DB instance class                        : Burstable classes (include t classes)
+                                              db.t3.micro 
+   Include previous generation classes      : true 
+   Storage type                             : General Purpose SSD (gp2)
+   Allocated storage                        : 20 GiB
+   Enable storage autoscalling              : True 
+   Maximum storage threshold                : 1000 GiB 
+   Availabillity & durability               : Do not create a standby instance 
+   Virtual private cloud (VPC)              : Default VPC - vpv-bd9bdcc7
+   Subnet group                             : default-vpc-bd9bdcc7
+   Public access                            : No 
+   VPC Security group                       : Choose existing - default 
+   Availability Zone                        : No preference 
+   Database authentication                  : Password authentication 
+   Additional configuration 
+   Database options                    
+   Initial database name                    : my-database 
+   DB parameter group                       : default.postgres13 
+   Enable automated backups                 : True 
+   Backup retention period                  : 7 days 
+   Backup window                            : No preference 
+   Copy tags to snapshots                   : True 
+   Enable replication in another AWS Region : False 
+   Enabe encryption                         : True 
+   Maintenance 
+   Enable auto minor version upgrade        : True 
+   Maintenance window                       : No preference
+   Enable deletion protection               : False

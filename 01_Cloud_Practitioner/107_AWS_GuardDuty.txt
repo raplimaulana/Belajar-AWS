@@ -1,0 +1,15 @@
+### AWS GUARDDUTY ###
+
+What is IDS/IPS?
+Intrusion Detection System (IDS) and Intrusion Protection System is a device or software applications that monitors a network or system for malicious activity or policy violations.
+
+AWS GuardDuty is a threat detection service that continuously monitors for malicious, suspicious activity and unauthorized behavior.
+It uses ML to analyze following AWS logs:
+- CloudTrail Logs 
+- VPC Flow Logs 
+- DNS Logs 
+
+*it will alert you of Findings, which you can automate a incident response via CloudWatch Events or with 3rd party services 
+
+##Launch AWS GuardDuty 
+AWS GuardDuty > Findings 

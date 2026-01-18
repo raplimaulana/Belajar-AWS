@@ -1,0 +1,13 @@
+### AWS IN CHINA ###
+
+AWS China is AWS cloud offerings in Mainland China.
+AWS China is completely isolate intentionally from AWS Global to meet regulatory compliance for mailand China.
+AWS China is on it's own domain at amazonaws.cn.
+
+In order to operate AWS in China region, you need have a Chinese Business License (ICP license).
+Not all services are available in China e.g. Route53.
+Running in Mainland China means you would not need to traverse the great firewall.
+
+AWS has two regions in Mainland China:
+- CN-NorthWest-1 operated by NSWCF (Ningxia)
+- CN-North-1 operated by SINNET (Beijing)

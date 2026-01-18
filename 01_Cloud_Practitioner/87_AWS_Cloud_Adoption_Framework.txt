@@ -1,0 +1,28 @@
+### AWS CLOUD ADOPTION FRAMEWORK ###
+
+AWS Cloud Adoption Framework (CAF) is a whitepaper to help you plan your migration from on-premise to AWS.
+
+At the highest level, AWS CAF organize guidance into 6 focus areas:
+• Business Perspective 
+  e.g: Business Manager, Finance Manager, Budget Owner, Strategy Stakeholders.
+  How to update staff skill and organizational processes to optimize business value as they move operations to cloud.
+
+• People Perspective
+  e.g: Human Resources, Staffing, People Managers.
+  How to update the staff skills and organizational processes to optimize and maintain their workforce, and ensure competencies are in place at the appropriate time.
+
+• Governance Perspective
+  e.g: CIO, Program Managers, Project Managers, Enterprise Architects, Business Analysts.
+  How to update the staff skills and organizational processes that are necessary to ensure business governance in the cloud, and manage and measure cloud investments to evaluate their business outcomes.
+
+• Platform Perspective
+  e.g: CTO, IT Managers, Solution Architects.
+  How to update the staff skills and organizational processes that are necessary to deliver and optimize cloud solutions and services.
+
+• Security Perspective
+  e.g: CISO, IT Security Managers, IT Security Analysts.
+  How to update the staff skills and organizational processes that are necessary to ensure that the architecture deployed in the cloud aligns to the organization’s security control requirements, resiliency, and compliance requirements.
+
+• Operations Perspective
+  e.g: IT Operations Managers, IT Support Managers.
+  How to update the staff skills and organizational processes that are necessary to ensure system health and reliability during the move of operations to the cloud and then to operate using agile, ongoing, cloud computing best practices.

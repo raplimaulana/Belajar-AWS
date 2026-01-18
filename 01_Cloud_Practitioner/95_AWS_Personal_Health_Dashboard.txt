@@ -1,0 +1,6 @@
+### AWS PERSONAL HEALTH DASHBOARD ###
+
+AWS Personal Health Dashboard provides alert and guidance for AWS events that might affect your environment.
+All AWS customer can access Personal Health Dashboard.
+Personal Health Dashboard show recent events and shows proactive notifications so that you can plan for scheduled activities.
+Use these alerts to get noitified about changes that can effect your AWS resources and then follow the guidance to diagnose and resolve issues.

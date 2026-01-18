@@ -1,0 +1,17 @@
+### AWS PRICING CALCULATOR ###
+
+AWS Pricing Calculator is a free cost estimate tool that can be used within your web browser without need an AWS account to estimate cost of various AWS services.
+You can export your final estimate to a CSV.
+https://calculator.aws/.
+
+##Create AWS Pricing Calculator 
+calculator.aws > Create estimate > 
+
+AWS services : Search all services
+Find Service : ec2 
+
+Create estimate : Configure Amazon EC2  
+Region          : US East (Ohio)
+Tenancy         : Shared Instances 
+Operating system : Linux 
+....
